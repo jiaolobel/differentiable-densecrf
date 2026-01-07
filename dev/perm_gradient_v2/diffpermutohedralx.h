@@ -52,7 +52,7 @@ class Permutohedral {
     void eval_seqcompute_numerical_gradient(float *inp, const int vd,
                                             const float *dout, float *gradinp);
     // For validation
-    void mteval_ffseqcompute_numerical_gradient(double *inp, const int vd,
+    void mteval_ffseqcompute_numerical_gradient(const double *inp, const int vd,
                                                 const double *dout,
                                                 double *gradinp);
 

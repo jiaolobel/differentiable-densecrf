@@ -14,8 +14,8 @@ from pydiffpermutohedralx import PyPermutohedral
 
 from gradchecker import rel_error
 
-size = 128
-n_thread = 1
+size = 512
+n_thread = 8
 reversal = False
 
 im = Image.open('E:/Research/experiment_data/lenna.png').resize((size, size))
@@ -141,25 +141,35 @@ dout[:] = np.random.rand(N) * 5
 print(np.abs(inp).min(), np.abs(dout).min(), inp.dtype, dout.dtype)
 
 lattice.ffseqgradient(dout, vd, dinp)
-lattice.eval_ffseqcompute_numerical_gradient(inp, vd, dout, gradinp)
+# lattice.eval_ffseqcompute_numerical_gradient(inp, vd, dout, gradinp)
 # gradinp[:] = eval_numerical_gradient_array(pyffcompute, inp, dout, h=1e-4)
 
-print(np.allclose(dinp, gradinp))
-print(rel_error(dinp, gradinp))
+gradinp2 = np.zeros_like(gradinp, dtype=gradinp.dtype)
+lattice.mteval_ffseqcompute_numerical_gradient(inp, vd, dout, gradinp2)
 
-for i in range(N):
-    if not np.allclose(dinp[i], gradinp[i]):
-        print(dinp[i], gradinp[i])
+print("np.allclose(dinp, gradinp)", np.allclose(dinp, gradinp))
+print("rel_error(dinp, gradinp)", rel_error(dinp, gradinp))
+
+print("np.allclose(dinp, gradinp2)", np.allclose(dinp, gradinp2))
+print("rel_error(dinp, gradinp2)", rel_error(dinp, gradinp2))
+
+print("np.allclose(gradinp, gradinp2)", np.allclose(gradinp, gradinp2))
+
+# for i in range(N):
+#     if not np.allclose(dinp[i], gradinp[i]):
+#         print(dinp[i], gradinp[i])
 
 
 dinp /= (dinp.max() + 1e-5)
 # dinp_nonrev /= (dinp_nonrev.max() + 1e-5)
 gradinp /= (gradinp.max() + 1e-5)
+gradinp2 /= (gradinp2.max() + 1e-5)
 
 cv2.imshow('im', im[..., ::-1])
 cv2.imshow('dst', dst[..., ::-1])
 cv2.imshow("dinp", dinp.reshape([h, w])[..., ::-1])
 cv2.imshow("gradinp", gradinp.reshape([h, w])[..., ::-1])
+cv2.imshow("gradinp2", gradinp2.reshape([h, w])[..., ::-1])
 # cv2.imshow("dinp_nonrev", dinp_nonrev.reshape([h, w])[..., ::-1])
 # cv2.imshow("diff", diff.reshape([h, w])[..., ::-1])
 cv2.waitKey()

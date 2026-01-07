@@ -1664,7 +1664,7 @@ struct __pyx_MemviewEnum_obj;
 struct __pyx_memoryview_obj;
 struct __pyx_memoryviewslice_obj;
 
-/* "pydiffpermutohedralx.pyx":28
+/* "pydiffpermutohedralx.pyx":29
  * 
  * 
  * cdef class PyPermutohedral:             # <<<<<<<<<<<<<<
@@ -2877,7 +2877,7 @@ static const char __pyx_k__7[] = ")";
 static const char __pyx_k_gc[] = "gc";
 static const char __pyx_k_id[] = "id";
 static const char __pyx_k_vd[] = "vd";
-static const char __pyx_k__35[] = "?";
+static const char __pyx_k__36[] = "?";
 static const char __pyx_k_abc[] = "abc";
 static const char __pyx_k_and[] = " and ";
 static const char __pyx_k_got[] = " (got ";
@@ -3005,10 +3005,12 @@ static const char __pyx_k_Invalid_mode_expected_c_or_fortr[] = "Invalid mode, ex
 static const char __pyx_k_Out_of_bounds_on_buffer_access_a[] = "Out of bounds on buffer access (axis ";
 static const char __pyx_k_PyPermutohedral___setstate_cytho[] = "PyPermutohedral.__setstate_cython__";
 static const char __pyx_k_PyPermutohedral_eval_ffseqcomput[] = "PyPermutohedral.eval_ffseqcompute_numerical_gradient";
+static const char __pyx_k_PyPermutohedral_mteval_ffseqcomp[] = "PyPermutohedral.mteval_ffseqcompute_numerical_gradient";
 static const char __pyx_k_Unable_to_convert_item_to_object[] = "Unable to convert item to object";
 static const char __pyx_k_eval_ffseqcompute_numerical_grad[] = "eval_ffseqcompute_numerical_gradient";
 static const char __pyx_k_eval_seqcompute_numerical_gradie[] = "eval_seqcompute_numerical_gradient";
 static const char __pyx_k_got_differing_extents_in_dimensi[] = "got differing extents in dimension ";
+static const char __pyx_k_mteval_ffseqcompute_numerical_gr[] = "mteval_ffseqcompute_numerical_gradient";
 static const char __pyx_k_no_default___reduce___due_to_non[] = "no default __reduce__ due to non-trivial __cinit__";
 static const char __pyx_k_unable_to_allocate_shape_and_str[] = "unable to allocate shape and strides.";
 /* #### Code section: decls ### */
@@ -3062,8 +3064,9 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_10ffseqcomput
 static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_12ffseqgradient(struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self, __Pyx_memviewslice __pyx_v_dout, int __pyx_v_vd, __Pyx_memviewslice __pyx_v_dinp); /* proto */
 static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_14eval_ffseqcompute_numerical_gradient(struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self, __Pyx_memviewslice __pyx_v_inp, int __pyx_v_vd, __Pyx_memviewslice __pyx_v_dout, __Pyx_memviewslice __pyx_v_gradinp); /* proto */
 static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_16eval_seqcompute_numerical_gradient(struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self, __Pyx_memviewslice __pyx_v_inp, int __pyx_v_vd, __Pyx_memviewslice __pyx_v_dout, __Pyx_memviewslice __pyx_v_gradinp); /* proto */
-static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_18__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_20__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
+static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_18mteval_ffseqcompute_numerical_gradient(struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self, __Pyx_memviewslice __pyx_v_inp, int __pyx_v_vd, __Pyx_memviewslice __pyx_v_dout, __Pyx_memviewslice __pyx_v_gradinp); /* proto */
+static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_20__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_22__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
 static PyObject *__pyx_tp_new_20pydiffpermutohedralx_PyPermutohedral(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
 static PyObject *__pyx_tp_new_array(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
 static PyObject *__pyx_tp_new_Enum(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
@@ -3143,6 +3146,7 @@ typedef struct {
   PyObject *__pyx_n_s_PyPermutohedral_eval_seqcompute;
   PyObject *__pyx_n_s_PyPermutohedral_ffseqcompute;
   PyObject *__pyx_n_s_PyPermutohedral_ffseqgradient;
+  PyObject *__pyx_n_s_PyPermutohedral_mteval_ffseqcomp;
   PyObject *__pyx_n_s_PyPermutohedral_seqcompute;
   PyObject *__pyx_n_s_PyPermutohedral_seqgradient;
   PyObject *__pyx_n_s_PyPermutohedral_seqinit;
@@ -3154,7 +3158,7 @@ typedef struct {
   PyObject *__pyx_n_s_View_MemoryView;
   PyObject *__pyx_kp_u__2;
   PyObject *__pyx_n_s__3;
-  PyObject *__pyx_n_s__35;
+  PyObject *__pyx_n_s__36;
   PyObject *__pyx_kp_u__6;
   PyObject *__pyx_kp_u__7;
   PyObject *__pyx_n_s_abc;
@@ -3208,6 +3212,7 @@ typedef struct {
   PyObject *__pyx_n_s_main;
   PyObject *__pyx_n_s_memview;
   PyObject *__pyx_n_s_mode;
+  PyObject *__pyx_n_s_mteval_ffseqcompute_numerical_gr;
   PyObject *__pyx_n_s_n_thread;
   PyObject *__pyx_n_s_name;
   PyObject *__pyx_n_s_name_2;
@@ -3282,8 +3287,8 @@ typedef struct {
   PyObject *__pyx_tuple__22;
   PyObject *__pyx_tuple__24;
   PyObject *__pyx_tuple__28;
-  PyObject *__pyx_tuple__31;
-  PyObject *__pyx_tuple__33;
+  PyObject *__pyx_tuple__32;
+  PyObject *__pyx_tuple__34;
   PyObject *__pyx_codeobj__19;
   PyObject *__pyx_codeobj__21;
   PyObject *__pyx_codeobj__23;
@@ -3292,8 +3297,9 @@ typedef struct {
   PyObject *__pyx_codeobj__27;
   PyObject *__pyx_codeobj__29;
   PyObject *__pyx_codeobj__30;
-  PyObject *__pyx_codeobj__32;
-  PyObject *__pyx_codeobj__34;
+  PyObject *__pyx_codeobj__31;
+  PyObject *__pyx_codeobj__33;
+  PyObject *__pyx_codeobj__35;
 } __pyx_mstate;
 
 #if CYTHON_USE_MODULE_STATE
@@ -3379,6 +3385,7 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_n_s_PyPermutohedral_eval_seqcompute);
   Py_CLEAR(clear_module_state->__pyx_n_s_PyPermutohedral_ffseqcompute);
   Py_CLEAR(clear_module_state->__pyx_n_s_PyPermutohedral_ffseqgradient);
+  Py_CLEAR(clear_module_state->__pyx_n_s_PyPermutohedral_mteval_ffseqcomp);
   Py_CLEAR(clear_module_state->__pyx_n_s_PyPermutohedral_seqcompute);
   Py_CLEAR(clear_module_state->__pyx_n_s_PyPermutohedral_seqgradient);
   Py_CLEAR(clear_module_state->__pyx_n_s_PyPermutohedral_seqinit);
@@ -3390,7 +3397,7 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_n_s_View_MemoryView);
   Py_CLEAR(clear_module_state->__pyx_kp_u__2);
   Py_CLEAR(clear_module_state->__pyx_n_s__3);
-  Py_CLEAR(clear_module_state->__pyx_n_s__35);
+  Py_CLEAR(clear_module_state->__pyx_n_s__36);
   Py_CLEAR(clear_module_state->__pyx_kp_u__6);
   Py_CLEAR(clear_module_state->__pyx_kp_u__7);
   Py_CLEAR(clear_module_state->__pyx_n_s_abc);
@@ -3444,6 +3451,7 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_n_s_main);
   Py_CLEAR(clear_module_state->__pyx_n_s_memview);
   Py_CLEAR(clear_module_state->__pyx_n_s_mode);
+  Py_CLEAR(clear_module_state->__pyx_n_s_mteval_ffseqcompute_numerical_gr);
   Py_CLEAR(clear_module_state->__pyx_n_s_n_thread);
   Py_CLEAR(clear_module_state->__pyx_n_s_name);
   Py_CLEAR(clear_module_state->__pyx_n_s_name_2);
@@ -3518,8 +3526,8 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_tuple__22);
   Py_CLEAR(clear_module_state->__pyx_tuple__24);
   Py_CLEAR(clear_module_state->__pyx_tuple__28);
-  Py_CLEAR(clear_module_state->__pyx_tuple__31);
-  Py_CLEAR(clear_module_state->__pyx_tuple__33);
+  Py_CLEAR(clear_module_state->__pyx_tuple__32);
+  Py_CLEAR(clear_module_state->__pyx_tuple__34);
   Py_CLEAR(clear_module_state->__pyx_codeobj__19);
   Py_CLEAR(clear_module_state->__pyx_codeobj__21);
   Py_CLEAR(clear_module_state->__pyx_codeobj__23);
@@ -3528,8 +3536,9 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_codeobj__27);
   Py_CLEAR(clear_module_state->__pyx_codeobj__29);
   Py_CLEAR(clear_module_state->__pyx_codeobj__30);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__32);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__34);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__31);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__33);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__35);
   return 0;
 }
 #endif
@@ -3593,6 +3602,7 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_n_s_PyPermutohedral_eval_seqcompute);
   Py_VISIT(traverse_module_state->__pyx_n_s_PyPermutohedral_ffseqcompute);
   Py_VISIT(traverse_module_state->__pyx_n_s_PyPermutohedral_ffseqgradient);
+  Py_VISIT(traverse_module_state->__pyx_n_s_PyPermutohedral_mteval_ffseqcomp);
   Py_VISIT(traverse_module_state->__pyx_n_s_PyPermutohedral_seqcompute);
   Py_VISIT(traverse_module_state->__pyx_n_s_PyPermutohedral_seqgradient);
   Py_VISIT(traverse_module_state->__pyx_n_s_PyPermutohedral_seqinit);
@@ -3604,7 +3614,7 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_n_s_View_MemoryView);
   Py_VISIT(traverse_module_state->__pyx_kp_u__2);
   Py_VISIT(traverse_module_state->__pyx_n_s__3);
-  Py_VISIT(traverse_module_state->__pyx_n_s__35);
+  Py_VISIT(traverse_module_state->__pyx_n_s__36);
   Py_VISIT(traverse_module_state->__pyx_kp_u__6);
   Py_VISIT(traverse_module_state->__pyx_kp_u__7);
   Py_VISIT(traverse_module_state->__pyx_n_s_abc);
@@ -3658,6 +3668,7 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_n_s_main);
   Py_VISIT(traverse_module_state->__pyx_n_s_memview);
   Py_VISIT(traverse_module_state->__pyx_n_s_mode);
+  Py_VISIT(traverse_module_state->__pyx_n_s_mteval_ffseqcompute_numerical_gr);
   Py_VISIT(traverse_module_state->__pyx_n_s_n_thread);
   Py_VISIT(traverse_module_state->__pyx_n_s_name);
   Py_VISIT(traverse_module_state->__pyx_n_s_name_2);
@@ -3732,8 +3743,8 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_tuple__22);
   Py_VISIT(traverse_module_state->__pyx_tuple__24);
   Py_VISIT(traverse_module_state->__pyx_tuple__28);
-  Py_VISIT(traverse_module_state->__pyx_tuple__31);
-  Py_VISIT(traverse_module_state->__pyx_tuple__33);
+  Py_VISIT(traverse_module_state->__pyx_tuple__32);
+  Py_VISIT(traverse_module_state->__pyx_tuple__34);
   Py_VISIT(traverse_module_state->__pyx_codeobj__19);
   Py_VISIT(traverse_module_state->__pyx_codeobj__21);
   Py_VISIT(traverse_module_state->__pyx_codeobj__23);
@@ -3742,8 +3753,9 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_codeobj__27);
   Py_VISIT(traverse_module_state->__pyx_codeobj__29);
   Py_VISIT(traverse_module_state->__pyx_codeobj__30);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__32);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__34);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__31);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__33);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__35);
   return 0;
 }
 #endif
@@ -3819,6 +3831,7 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_n_s_PyPermutohedral_eval_seqcompute __pyx_mstate_global->__pyx_n_s_PyPermutohedral_eval_seqcompute
 #define __pyx_n_s_PyPermutohedral_ffseqcompute __pyx_mstate_global->__pyx_n_s_PyPermutohedral_ffseqcompute
 #define __pyx_n_s_PyPermutohedral_ffseqgradient __pyx_mstate_global->__pyx_n_s_PyPermutohedral_ffseqgradient
+#define __pyx_n_s_PyPermutohedral_mteval_ffseqcomp __pyx_mstate_global->__pyx_n_s_PyPermutohedral_mteval_ffseqcomp
 #define __pyx_n_s_PyPermutohedral_seqcompute __pyx_mstate_global->__pyx_n_s_PyPermutohedral_seqcompute
 #define __pyx_n_s_PyPermutohedral_seqgradient __pyx_mstate_global->__pyx_n_s_PyPermutohedral_seqgradient
 #define __pyx_n_s_PyPermutohedral_seqinit __pyx_mstate_global->__pyx_n_s_PyPermutohedral_seqinit
@@ -3830,7 +3843,7 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_n_s_View_MemoryView __pyx_mstate_global->__pyx_n_s_View_MemoryView
 #define __pyx_kp_u__2 __pyx_mstate_global->__pyx_kp_u__2
 #define __pyx_n_s__3 __pyx_mstate_global->__pyx_n_s__3
-#define __pyx_n_s__35 __pyx_mstate_global->__pyx_n_s__35
+#define __pyx_n_s__36 __pyx_mstate_global->__pyx_n_s__36
 #define __pyx_kp_u__6 __pyx_mstate_global->__pyx_kp_u__6
 #define __pyx_kp_u__7 __pyx_mstate_global->__pyx_kp_u__7
 #define __pyx_n_s_abc __pyx_mstate_global->__pyx_n_s_abc
@@ -3884,6 +3897,7 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_n_s_main __pyx_mstate_global->__pyx_n_s_main
 #define __pyx_n_s_memview __pyx_mstate_global->__pyx_n_s_memview
 #define __pyx_n_s_mode __pyx_mstate_global->__pyx_n_s_mode
+#define __pyx_n_s_mteval_ffseqcompute_numerical_gr __pyx_mstate_global->__pyx_n_s_mteval_ffseqcompute_numerical_gr
 #define __pyx_n_s_n_thread __pyx_mstate_global->__pyx_n_s_n_thread
 #define __pyx_n_s_name __pyx_mstate_global->__pyx_n_s_name
 #define __pyx_n_s_name_2 __pyx_mstate_global->__pyx_n_s_name_2
@@ -3958,8 +3972,8 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_tuple__22 __pyx_mstate_global->__pyx_tuple__22
 #define __pyx_tuple__24 __pyx_mstate_global->__pyx_tuple__24
 #define __pyx_tuple__28 __pyx_mstate_global->__pyx_tuple__28
-#define __pyx_tuple__31 __pyx_mstate_global->__pyx_tuple__31
-#define __pyx_tuple__33 __pyx_mstate_global->__pyx_tuple__33
+#define __pyx_tuple__32 __pyx_mstate_global->__pyx_tuple__32
+#define __pyx_tuple__34 __pyx_mstate_global->__pyx_tuple__34
 #define __pyx_codeobj__19 __pyx_mstate_global->__pyx_codeobj__19
 #define __pyx_codeobj__21 __pyx_mstate_global->__pyx_codeobj__21
 #define __pyx_codeobj__23 __pyx_mstate_global->__pyx_codeobj__23
@@ -3968,8 +3982,9 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_codeobj__27 __pyx_mstate_global->__pyx_codeobj__27
 #define __pyx_codeobj__29 __pyx_mstate_global->__pyx_codeobj__29
 #define __pyx_codeobj__30 __pyx_mstate_global->__pyx_codeobj__30
-#define __pyx_codeobj__32 __pyx_mstate_global->__pyx_codeobj__32
-#define __pyx_codeobj__34 __pyx_mstate_global->__pyx_codeobj__34
+#define __pyx_codeobj__31 __pyx_mstate_global->__pyx_codeobj__31
+#define __pyx_codeobj__33 __pyx_mstate_global->__pyx_codeobj__33
+#define __pyx_codeobj__35 __pyx_mstate_global->__pyx_codeobj__35
 /* #### Code section: module_code ### */
 
 /* "View.MemoryView":131
@@ -17600,7 +17615,7 @@ static PyObject *__pyx_unpickle_Enum__set_state(struct __pyx_MemviewEnum_obj *__
   return __pyx_r;
 }
 
-/* "pydiffpermutohedralx.pyx":31
+/* "pydiffpermutohedralx.pyx":32
  *     cdef Permutohedral *lattice
  * 
  *     def __cinit__(self, int N, int d, int n_thread, bool reversal) -> None:             # <<<<<<<<<<<<<<
@@ -17653,7 +17668,7 @@ static int __pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_1__cinit__(PyObject
           (void)__Pyx_Arg_NewRef_VARARGS(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 31, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 32, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -17661,9 +17676,9 @@ static int __pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_1__cinit__(PyObject
           (void)__Pyx_Arg_NewRef_VARARGS(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 31, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 32, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 4, 4, 1); __PYX_ERR(1, 31, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 4, 4, 1); __PYX_ERR(1, 32, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -17671,9 +17686,9 @@ static int __pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_1__cinit__(PyObject
           (void)__Pyx_Arg_NewRef_VARARGS(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 31, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 32, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 4, 4, 2); __PYX_ERR(1, 31, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 4, 4, 2); __PYX_ERR(1, 32, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  3:
@@ -17681,14 +17696,14 @@ static int __pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_1__cinit__(PyObject
           (void)__Pyx_Arg_NewRef_VARARGS(values[3]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 31, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 32, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 4, 4, 3); __PYX_ERR(1, 31, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 4, 4, 3); __PYX_ERR(1, 32, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "__cinit__") < 0)) __PYX_ERR(1, 31, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "__cinit__") < 0)) __PYX_ERR(1, 32, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 4)) {
       goto __pyx_L5_argtuple_error;
@@ -17698,14 +17713,14 @@ static int __pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_1__cinit__(PyObject
       values[2] = __Pyx_Arg_VARARGS(__pyx_args, 2);
       values[3] = __Pyx_Arg_VARARGS(__pyx_args, 3);
     }
-    __pyx_v_N = __Pyx_PyInt_As_int(values[0]); if (unlikely((__pyx_v_N == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 31, __pyx_L3_error)
-    __pyx_v_d = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_d == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 31, __pyx_L3_error)
-    __pyx_v_n_thread = __Pyx_PyInt_As_int(values[2]); if (unlikely((__pyx_v_n_thread == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 31, __pyx_L3_error)
-    __pyx_v_reversal = __Pyx_PyObject_IsTrue(values[3]); if (unlikely((__pyx_v_reversal == ((bool)-1)) && PyErr_Occurred())) __PYX_ERR(1, 31, __pyx_L3_error)
+    __pyx_v_N = __Pyx_PyInt_As_int(values[0]); if (unlikely((__pyx_v_N == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 32, __pyx_L3_error)
+    __pyx_v_d = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_d == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 32, __pyx_L3_error)
+    __pyx_v_n_thread = __Pyx_PyInt_As_int(values[2]); if (unlikely((__pyx_v_n_thread == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 32, __pyx_L3_error)
+    __pyx_v_reversal = __Pyx_PyObject_IsTrue(values[3]); if (unlikely((__pyx_v_reversal == ((bool)-1)) && PyErr_Occurred())) __PYX_ERR(1, 32, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 4, 4, __pyx_nargs); __PYX_ERR(1, 31, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 4, 4, __pyx_nargs); __PYX_ERR(1, 32, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -17739,7 +17754,7 @@ static int __pyx_pf_20pydiffpermutohedralx_15PyPermutohedral___cinit__(struct __
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
 
-  /* "pydiffpermutohedralx.pyx":32
+  /* "pydiffpermutohedralx.pyx":33
  * 
  *     def __cinit__(self, int N, int d, int n_thread, bool reversal) -> None:
  *         self.lattice = new Permutohedral(N, d, n_thread, reversal)             # <<<<<<<<<<<<<<
@@ -17750,11 +17765,11 @@ static int __pyx_pf_20pydiffpermutohedralx_15PyPermutohedral___cinit__(struct __
     __pyx_t_1 = new Permutohedral(__pyx_v_N, __pyx_v_d, __pyx_v_n_thread, __pyx_v_reversal);
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 32, __pyx_L1_error)
+    __PYX_ERR(1, 33, __pyx_L1_error)
   }
   __pyx_v_self->lattice = __pyx_t_1;
 
-  /* "pydiffpermutohedralx.pyx":31
+  /* "pydiffpermutohedralx.pyx":32
  *     cdef Permutohedral *lattice
  * 
  *     def __cinit__(self, int N, int d, int n_thread, bool reversal) -> None:             # <<<<<<<<<<<<<<
@@ -17772,7 +17787,7 @@ static int __pyx_pf_20pydiffpermutohedralx_15PyPermutohedral___cinit__(struct __
   return __pyx_r;
 }
 
-/* "pydiffpermutohedralx.pyx":34
+/* "pydiffpermutohedralx.pyx":35
  *         self.lattice = new Permutohedral(N, d, n_thread, reversal)
  * 
  *     def __dealloc__(self):             # <<<<<<<<<<<<<<
@@ -17795,7 +17810,7 @@ static void __pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_3__dealloc__(PyObj
 
 static void __pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_2__dealloc__(struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self) {
 
-  /* "pydiffpermutohedralx.pyx":35
+  /* "pydiffpermutohedralx.pyx":36
  * 
  *     def __dealloc__(self):
  *         del self.lattice             # <<<<<<<<<<<<<<
@@ -17804,7 +17819,7 @@ static void __pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_2__dealloc__(struc
  */
   delete __pyx_v_self->lattice;
 
-  /* "pydiffpermutohedralx.pyx":34
+  /* "pydiffpermutohedralx.pyx":35
  *         self.lattice = new Permutohedral(N, d, n_thread, reversal)
  * 
  *     def __dealloc__(self):             # <<<<<<<<<<<<<<
@@ -17815,7 +17830,7 @@ static void __pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_2__dealloc__(struc
   /* function exit code */
 }
 
-/* "pydiffpermutohedralx.pyx":37
+/* "pydiffpermutohedralx.pyx":38
  *         del self.lattice
  * 
  *     def seqinit(self, float[:] feature):             # <<<<<<<<<<<<<<
@@ -17876,23 +17891,23 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 37, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 38, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "seqinit") < 0)) __PYX_ERR(1, 37, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "seqinit") < 0)) __PYX_ERR(1, 38, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_Arg_FASTCALL(__pyx_args, 0);
     }
-    __pyx_v_feature = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_feature.memview)) __PYX_ERR(1, 37, __pyx_L3_error)
+    __pyx_v_feature = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_feature.memview)) __PYX_ERR(1, 38, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("seqinit", 1, 1, 1, __pyx_nargs); __PYX_ERR(1, 37, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("seqinit", 1, 1, 1, __pyx_nargs); __PYX_ERR(1, 38, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -17931,7 +17946,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_4seqinit(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("seqinit", 1);
 
-  /* "pydiffpermutohedralx.pyx":38
+  /* "pydiffpermutohedralx.pyx":39
  * 
  *     def seqinit(self, float[:] feature):
  *         self.lattice.seqinit(&feature[0])             # <<<<<<<<<<<<<<
@@ -17946,16 +17961,16 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_4seqinit(stru
   } else if (unlikely(__pyx_t_1 >= __pyx_v_feature.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 38, __pyx_L1_error)
+    __PYX_ERR(1, 39, __pyx_L1_error)
   }
   try {
     __pyx_v_self->lattice->seqinit((&(*((float *) ( /* dim=0 */ (__pyx_v_feature.data + __pyx_t_1 * __pyx_v_feature.strides[0]) )))));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 38, __pyx_L1_error)
+    __PYX_ERR(1, 39, __pyx_L1_error)
   }
 
-  /* "pydiffpermutohedralx.pyx":37
+  /* "pydiffpermutohedralx.pyx":38
  *         del self.lattice
  * 
  *     def seqinit(self, float[:] feature):             # <<<<<<<<<<<<<<
@@ -17975,7 +17990,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_4seqinit(stru
   return __pyx_r;
 }
 
-/* "pydiffpermutohedralx.pyx":40
+/* "pydiffpermutohedralx.pyx":41
  *         self.lattice.seqinit(&feature[0])
  * 
  *     def seqcompute(self, float[:] inp, int vd, float[:] out):             # <<<<<<<<<<<<<<
@@ -18042,7 +18057,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 40, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 41, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -18050,9 +18065,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 40, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 41, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("seqcompute", 1, 3, 3, 1); __PYX_ERR(1, 40, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("seqcompute", 1, 3, 3, 1); __PYX_ERR(1, 41, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -18060,14 +18075,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 40, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 41, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("seqcompute", 1, 3, 3, 2); __PYX_ERR(1, 40, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("seqcompute", 1, 3, 3, 2); __PYX_ERR(1, 41, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "seqcompute") < 0)) __PYX_ERR(1, 40, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "seqcompute") < 0)) __PYX_ERR(1, 41, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
@@ -18076,13 +18091,13 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       values[1] = __Pyx_Arg_FASTCALL(__pyx_args, 1);
       values[2] = __Pyx_Arg_FASTCALL(__pyx_args, 2);
     }
-    __pyx_v_inp = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_inp.memview)) __PYX_ERR(1, 40, __pyx_L3_error)
-    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 40, __pyx_L3_error)
-    __pyx_v_out = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_out.memview)) __PYX_ERR(1, 40, __pyx_L3_error)
+    __pyx_v_inp = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_inp.memview)) __PYX_ERR(1, 41, __pyx_L3_error)
+    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 41, __pyx_L3_error)
+    __pyx_v_out = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_out.memview)) __PYX_ERR(1, 41, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("seqcompute", 1, 3, 3, __pyx_nargs); __PYX_ERR(1, 40, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("seqcompute", 1, 3, 3, __pyx_nargs); __PYX_ERR(1, 41, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -18124,7 +18139,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_6seqcompute(s
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("seqcompute", 1);
 
-  /* "pydiffpermutohedralx.pyx":41
+  /* "pydiffpermutohedralx.pyx":42
  * 
  *     def seqcompute(self, float[:] inp, int vd, float[:] out):
  *         self.lattice.seqcompute(&inp[0], vd, &out[0])             # <<<<<<<<<<<<<<
@@ -18139,7 +18154,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_6seqcompute(s
   } else if (unlikely(__pyx_t_1 >= __pyx_v_inp.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 41, __pyx_L1_error)
+    __PYX_ERR(1, 42, __pyx_L1_error)
   }
   __pyx_t_3 = 0;
   __pyx_t_2 = -1;
@@ -18149,16 +18164,16 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_6seqcompute(s
   } else if (unlikely(__pyx_t_3 >= __pyx_v_out.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 41, __pyx_L1_error)
+    __PYX_ERR(1, 42, __pyx_L1_error)
   }
   try {
     __pyx_v_self->lattice->seqcompute((&(*((float *) ( /* dim=0 */ (__pyx_v_inp.data + __pyx_t_1 * __pyx_v_inp.strides[0]) )))), __pyx_v_vd, (&(*((float *) ( /* dim=0 */ (__pyx_v_out.data + __pyx_t_3 * __pyx_v_out.strides[0]) )))));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 41, __pyx_L1_error)
+    __PYX_ERR(1, 42, __pyx_L1_error)
   }
 
-  /* "pydiffpermutohedralx.pyx":40
+  /* "pydiffpermutohedralx.pyx":41
  *         self.lattice.seqinit(&feature[0])
  * 
  *     def seqcompute(self, float[:] inp, int vd, float[:] out):             # <<<<<<<<<<<<<<
@@ -18178,7 +18193,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_6seqcompute(s
   return __pyx_r;
 }
 
-/* "pydiffpermutohedralx.pyx":43
+/* "pydiffpermutohedralx.pyx":44
  *         self.lattice.seqcompute(&inp[0], vd, &out[0])
  * 
  *     def seqgradient(self, float[:] dout, int vd, float[:] dinp):             # <<<<<<<<<<<<<<
@@ -18245,7 +18260,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 43, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 44, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -18253,9 +18268,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 43, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 44, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("seqgradient", 1, 3, 3, 1); __PYX_ERR(1, 43, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("seqgradient", 1, 3, 3, 1); __PYX_ERR(1, 44, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -18263,14 +18278,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 43, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 44, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("seqgradient", 1, 3, 3, 2); __PYX_ERR(1, 43, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("seqgradient", 1, 3, 3, 2); __PYX_ERR(1, 44, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "seqgradient") < 0)) __PYX_ERR(1, 43, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "seqgradient") < 0)) __PYX_ERR(1, 44, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
@@ -18279,13 +18294,13 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       values[1] = __Pyx_Arg_FASTCALL(__pyx_args, 1);
       values[2] = __Pyx_Arg_FASTCALL(__pyx_args, 2);
     }
-    __pyx_v_dout = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dout.memview)) __PYX_ERR(1, 43, __pyx_L3_error)
-    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 43, __pyx_L3_error)
-    __pyx_v_dinp = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dinp.memview)) __PYX_ERR(1, 43, __pyx_L3_error)
+    __pyx_v_dout = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dout.memview)) __PYX_ERR(1, 44, __pyx_L3_error)
+    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 44, __pyx_L3_error)
+    __pyx_v_dinp = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dinp.memview)) __PYX_ERR(1, 44, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("seqgradient", 1, 3, 3, __pyx_nargs); __PYX_ERR(1, 43, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("seqgradient", 1, 3, 3, __pyx_nargs); __PYX_ERR(1, 44, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -18327,7 +18342,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_8seqgradient(
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("seqgradient", 1);
 
-  /* "pydiffpermutohedralx.pyx":44
+  /* "pydiffpermutohedralx.pyx":45
  * 
  *     def seqgradient(self, float[:] dout, int vd, float[:] dinp):
  *         self.lattice.seqgradient(&dout[0], vd, &dinp[0])             # <<<<<<<<<<<<<<
@@ -18342,7 +18357,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_8seqgradient(
   } else if (unlikely(__pyx_t_1 >= __pyx_v_dout.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 44, __pyx_L1_error)
+    __PYX_ERR(1, 45, __pyx_L1_error)
   }
   __pyx_t_3 = 0;
   __pyx_t_2 = -1;
@@ -18352,16 +18367,16 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_8seqgradient(
   } else if (unlikely(__pyx_t_3 >= __pyx_v_dinp.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 44, __pyx_L1_error)
+    __PYX_ERR(1, 45, __pyx_L1_error)
   }
   try {
     __pyx_v_self->lattice->seqgradient((&(*((float *) ( /* dim=0 */ (__pyx_v_dout.data + __pyx_t_1 * __pyx_v_dout.strides[0]) )))), __pyx_v_vd, (&(*((float *) ( /* dim=0 */ (__pyx_v_dinp.data + __pyx_t_3 * __pyx_v_dinp.strides[0]) )))));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 44, __pyx_L1_error)
+    __PYX_ERR(1, 45, __pyx_L1_error)
   }
 
-  /* "pydiffpermutohedralx.pyx":43
+  /* "pydiffpermutohedralx.pyx":44
  *         self.lattice.seqcompute(&inp[0], vd, &out[0])
  * 
  *     def seqgradient(self, float[:] dout, int vd, float[:] dinp):             # <<<<<<<<<<<<<<
@@ -18381,7 +18396,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_8seqgradient(
   return __pyx_r;
 }
 
-/* "pydiffpermutohedralx.pyx":46
+/* "pydiffpermutohedralx.pyx":47
  *         self.lattice.seqgradient(&dout[0], vd, &dinp[0])
  * 
  *     def ffseqcompute(self, double[:] inp, int vd, double[:] out):             # <<<<<<<<<<<<<<
@@ -18448,7 +18463,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 46, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 47, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -18456,9 +18471,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 46, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 47, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("ffseqcompute", 1, 3, 3, 1); __PYX_ERR(1, 46, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("ffseqcompute", 1, 3, 3, 1); __PYX_ERR(1, 47, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -18466,14 +18481,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 46, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 47, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("ffseqcompute", 1, 3, 3, 2); __PYX_ERR(1, 46, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("ffseqcompute", 1, 3, 3, 2); __PYX_ERR(1, 47, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "ffseqcompute") < 0)) __PYX_ERR(1, 46, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "ffseqcompute") < 0)) __PYX_ERR(1, 47, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
@@ -18482,13 +18497,13 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       values[1] = __Pyx_Arg_FASTCALL(__pyx_args, 1);
       values[2] = __Pyx_Arg_FASTCALL(__pyx_args, 2);
     }
-    __pyx_v_inp = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_inp.memview)) __PYX_ERR(1, 46, __pyx_L3_error)
-    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 46, __pyx_L3_error)
-    __pyx_v_out = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_out.memview)) __PYX_ERR(1, 46, __pyx_L3_error)
+    __pyx_v_inp = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_inp.memview)) __PYX_ERR(1, 47, __pyx_L3_error)
+    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 47, __pyx_L3_error)
+    __pyx_v_out = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_out.memview)) __PYX_ERR(1, 47, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("ffseqcompute", 1, 3, 3, __pyx_nargs); __PYX_ERR(1, 46, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("ffseqcompute", 1, 3, 3, __pyx_nargs); __PYX_ERR(1, 47, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -18530,7 +18545,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_10ffseqcomput
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("ffseqcompute", 1);
 
-  /* "pydiffpermutohedralx.pyx":47
+  /* "pydiffpermutohedralx.pyx":48
  * 
  *     def ffseqcompute(self, double[:] inp, int vd, double[:] out):
  *         self.lattice.ffseqcompute(&inp[0], vd, &out[0])             # <<<<<<<<<<<<<<
@@ -18545,7 +18560,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_10ffseqcomput
   } else if (unlikely(__pyx_t_1 >= __pyx_v_inp.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 47, __pyx_L1_error)
+    __PYX_ERR(1, 48, __pyx_L1_error)
   }
   __pyx_t_3 = 0;
   __pyx_t_2 = -1;
@@ -18555,16 +18570,16 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_10ffseqcomput
   } else if (unlikely(__pyx_t_3 >= __pyx_v_out.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 47, __pyx_L1_error)
+    __PYX_ERR(1, 48, __pyx_L1_error)
   }
   try {
     __pyx_v_self->lattice->ffseqcompute((&(*((double *) ( /* dim=0 */ (__pyx_v_inp.data + __pyx_t_1 * __pyx_v_inp.strides[0]) )))), __pyx_v_vd, (&(*((double *) ( /* dim=0 */ (__pyx_v_out.data + __pyx_t_3 * __pyx_v_out.strides[0]) )))));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 47, __pyx_L1_error)
+    __PYX_ERR(1, 48, __pyx_L1_error)
   }
 
-  /* "pydiffpermutohedralx.pyx":46
+  /* "pydiffpermutohedralx.pyx":47
  *         self.lattice.seqgradient(&dout[0], vd, &dinp[0])
  * 
  *     def ffseqcompute(self, double[:] inp, int vd, double[:] out):             # <<<<<<<<<<<<<<
@@ -18584,7 +18599,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_10ffseqcomput
   return __pyx_r;
 }
 
-/* "pydiffpermutohedralx.pyx":49
+/* "pydiffpermutohedralx.pyx":50
  *         self.lattice.ffseqcompute(&inp[0], vd, &out[0])
  * 
  *     def ffseqgradient(self, double[:] dout, int vd, double[:] dinp):             # <<<<<<<<<<<<<<
@@ -18651,7 +18666,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 49, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 50, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -18659,9 +18674,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 49, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 50, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("ffseqgradient", 1, 3, 3, 1); __PYX_ERR(1, 49, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("ffseqgradient", 1, 3, 3, 1); __PYX_ERR(1, 50, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -18669,14 +18684,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 49, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 50, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("ffseqgradient", 1, 3, 3, 2); __PYX_ERR(1, 49, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("ffseqgradient", 1, 3, 3, 2); __PYX_ERR(1, 50, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "ffseqgradient") < 0)) __PYX_ERR(1, 49, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "ffseqgradient") < 0)) __PYX_ERR(1, 50, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
@@ -18685,13 +18700,13 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       values[1] = __Pyx_Arg_FASTCALL(__pyx_args, 1);
       values[2] = __Pyx_Arg_FASTCALL(__pyx_args, 2);
     }
-    __pyx_v_dout = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dout.memview)) __PYX_ERR(1, 49, __pyx_L3_error)
-    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 49, __pyx_L3_error)
-    __pyx_v_dinp = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dinp.memview)) __PYX_ERR(1, 49, __pyx_L3_error)
+    __pyx_v_dout = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dout.memview)) __PYX_ERR(1, 50, __pyx_L3_error)
+    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 50, __pyx_L3_error)
+    __pyx_v_dinp = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dinp.memview)) __PYX_ERR(1, 50, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("ffseqgradient", 1, 3, 3, __pyx_nargs); __PYX_ERR(1, 49, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("ffseqgradient", 1, 3, 3, __pyx_nargs); __PYX_ERR(1, 50, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -18733,7 +18748,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_12ffseqgradie
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("ffseqgradient", 1);
 
-  /* "pydiffpermutohedralx.pyx":50
+  /* "pydiffpermutohedralx.pyx":51
  * 
  *     def ffseqgradient(self, double[:] dout, int vd, double[:] dinp):
  *         self.lattice.ffseqgradient(&dout[0], vd, &dinp[0])             # <<<<<<<<<<<<<<
@@ -18748,7 +18763,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_12ffseqgradie
   } else if (unlikely(__pyx_t_1 >= __pyx_v_dout.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 50, __pyx_L1_error)
+    __PYX_ERR(1, 51, __pyx_L1_error)
   }
   __pyx_t_3 = 0;
   __pyx_t_2 = -1;
@@ -18758,16 +18773,16 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_12ffseqgradie
   } else if (unlikely(__pyx_t_3 >= __pyx_v_dinp.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 50, __pyx_L1_error)
+    __PYX_ERR(1, 51, __pyx_L1_error)
   }
   try {
     __pyx_v_self->lattice->ffseqgradient((&(*((double *) ( /* dim=0 */ (__pyx_v_dout.data + __pyx_t_1 * __pyx_v_dout.strides[0]) )))), __pyx_v_vd, (&(*((double *) ( /* dim=0 */ (__pyx_v_dinp.data + __pyx_t_3 * __pyx_v_dinp.strides[0]) )))));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 50, __pyx_L1_error)
+    __PYX_ERR(1, 51, __pyx_L1_error)
   }
 
-  /* "pydiffpermutohedralx.pyx":49
+  /* "pydiffpermutohedralx.pyx":50
  *         self.lattice.ffseqcompute(&inp[0], vd, &out[0])
  * 
  *     def ffseqgradient(self, double[:] dout, int vd, double[:] dinp):             # <<<<<<<<<<<<<<
@@ -18787,7 +18802,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_12ffseqgradie
   return __pyx_r;
 }
 
-/* "pydiffpermutohedralx.pyx":52
+/* "pydiffpermutohedralx.pyx":53
  *         self.lattice.ffseqgradient(&dout[0], vd, &dinp[0])
  * 
  *     def eval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):             # <<<<<<<<<<<<<<
@@ -18857,7 +18872,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 52, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 53, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -18865,9 +18880,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 52, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 53, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("eval_ffseqcompute_numerical_gradient", 1, 4, 4, 1); __PYX_ERR(1, 52, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("eval_ffseqcompute_numerical_gradient", 1, 4, 4, 1); __PYX_ERR(1, 53, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -18875,9 +18890,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 52, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 53, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("eval_ffseqcompute_numerical_gradient", 1, 4, 4, 2); __PYX_ERR(1, 52, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("eval_ffseqcompute_numerical_gradient", 1, 4, 4, 2); __PYX_ERR(1, 53, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  3:
@@ -18885,14 +18900,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[3]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 52, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 53, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("eval_ffseqcompute_numerical_gradient", 1, 4, 4, 3); __PYX_ERR(1, 52, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("eval_ffseqcompute_numerical_gradient", 1, 4, 4, 3); __PYX_ERR(1, 53, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "eval_ffseqcompute_numerical_gradient") < 0)) __PYX_ERR(1, 52, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "eval_ffseqcompute_numerical_gradient") < 0)) __PYX_ERR(1, 53, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 4)) {
       goto __pyx_L5_argtuple_error;
@@ -18902,14 +18917,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       values[2] = __Pyx_Arg_FASTCALL(__pyx_args, 2);
       values[3] = __Pyx_Arg_FASTCALL(__pyx_args, 3);
     }
-    __pyx_v_inp = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_inp.memview)) __PYX_ERR(1, 52, __pyx_L3_error)
-    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 52, __pyx_L3_error)
-    __pyx_v_dout = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dout.memview)) __PYX_ERR(1, 52, __pyx_L3_error)
-    __pyx_v_gradinp = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[3], PyBUF_WRITABLE); if (unlikely(!__pyx_v_gradinp.memview)) __PYX_ERR(1, 52, __pyx_L3_error)
+    __pyx_v_inp = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_inp.memview)) __PYX_ERR(1, 53, __pyx_L3_error)
+    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 53, __pyx_L3_error)
+    __pyx_v_dout = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dout.memview)) __PYX_ERR(1, 53, __pyx_L3_error)
+    __pyx_v_gradinp = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[3], PyBUF_WRITABLE); if (unlikely(!__pyx_v_gradinp.memview)) __PYX_ERR(1, 53, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("eval_ffseqcompute_numerical_gradient", 1, 4, 4, __pyx_nargs); __PYX_ERR(1, 52, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("eval_ffseqcompute_numerical_gradient", 1, 4, 4, __pyx_nargs); __PYX_ERR(1, 53, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -18954,7 +18969,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_14eval_ffseqc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("eval_ffseqcompute_numerical_gradient", 1);
 
-  /* "pydiffpermutohedralx.pyx":53
+  /* "pydiffpermutohedralx.pyx":54
  * 
  *     def eval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):
  *         self.lattice.eval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])             # <<<<<<<<<<<<<<
@@ -18969,7 +18984,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_14eval_ffseqc
   } else if (unlikely(__pyx_t_1 >= __pyx_v_inp.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 53, __pyx_L1_error)
+    __PYX_ERR(1, 54, __pyx_L1_error)
   }
   __pyx_t_3 = 0;
   __pyx_t_2 = -1;
@@ -18979,7 +18994,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_14eval_ffseqc
   } else if (unlikely(__pyx_t_3 >= __pyx_v_dout.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 53, __pyx_L1_error)
+    __PYX_ERR(1, 54, __pyx_L1_error)
   }
   __pyx_t_4 = 0;
   __pyx_t_2 = -1;
@@ -18989,16 +19004,16 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_14eval_ffseqc
   } else if (unlikely(__pyx_t_4 >= __pyx_v_gradinp.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 53, __pyx_L1_error)
+    __PYX_ERR(1, 54, __pyx_L1_error)
   }
   try {
     __pyx_v_self->lattice->eval_ffseqcompute_numerical_gradient((&(*((double *) ( /* dim=0 */ (__pyx_v_inp.data + __pyx_t_1 * __pyx_v_inp.strides[0]) )))), __pyx_v_vd, (&(*((double *) ( /* dim=0 */ (__pyx_v_dout.data + __pyx_t_3 * __pyx_v_dout.strides[0]) )))), (&(*((double *) ( /* dim=0 */ (__pyx_v_gradinp.data + __pyx_t_4 * __pyx_v_gradinp.strides[0]) )))));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 53, __pyx_L1_error)
+    __PYX_ERR(1, 54, __pyx_L1_error)
   }
 
-  /* "pydiffpermutohedralx.pyx":52
+  /* "pydiffpermutohedralx.pyx":53
  *         self.lattice.ffseqgradient(&dout[0], vd, &dinp[0])
  * 
  *     def eval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):             # <<<<<<<<<<<<<<
@@ -19018,7 +19033,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_14eval_ffseqc
   return __pyx_r;
 }
 
-/* "pydiffpermutohedralx.pyx":55
+/* "pydiffpermutohedralx.pyx":56
  *         self.lattice.eval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
  * 
  *     def eval_seqcompute_numerical_gradient(self, float[:] inp, int vd, float[:] dout, float[:] gradinp):             # <<<<<<<<<<<<<<
@@ -19088,7 +19103,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 55, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 56, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -19096,9 +19111,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 55, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 56, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("eval_seqcompute_numerical_gradient", 1, 4, 4, 1); __PYX_ERR(1, 55, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("eval_seqcompute_numerical_gradient", 1, 4, 4, 1); __PYX_ERR(1, 56, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -19106,9 +19121,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 55, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 56, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("eval_seqcompute_numerical_gradient", 1, 4, 4, 2); __PYX_ERR(1, 55, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("eval_seqcompute_numerical_gradient", 1, 4, 4, 2); __PYX_ERR(1, 56, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  3:
@@ -19116,14 +19131,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[3]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 55, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 56, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("eval_seqcompute_numerical_gradient", 1, 4, 4, 3); __PYX_ERR(1, 55, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("eval_seqcompute_numerical_gradient", 1, 4, 4, 3); __PYX_ERR(1, 56, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "eval_seqcompute_numerical_gradient") < 0)) __PYX_ERR(1, 55, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "eval_seqcompute_numerical_gradient") < 0)) __PYX_ERR(1, 56, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 4)) {
       goto __pyx_L5_argtuple_error;
@@ -19133,14 +19148,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       values[2] = __Pyx_Arg_FASTCALL(__pyx_args, 2);
       values[3] = __Pyx_Arg_FASTCALL(__pyx_args, 3);
     }
-    __pyx_v_inp = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_inp.memview)) __PYX_ERR(1, 55, __pyx_L3_error)
-    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 55, __pyx_L3_error)
-    __pyx_v_dout = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dout.memview)) __PYX_ERR(1, 55, __pyx_L3_error)
-    __pyx_v_gradinp = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[3], PyBUF_WRITABLE); if (unlikely(!__pyx_v_gradinp.memview)) __PYX_ERR(1, 55, __pyx_L3_error)
+    __pyx_v_inp = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_inp.memview)) __PYX_ERR(1, 56, __pyx_L3_error)
+    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 56, __pyx_L3_error)
+    __pyx_v_dout = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dout.memview)) __PYX_ERR(1, 56, __pyx_L3_error)
+    __pyx_v_gradinp = __Pyx_PyObject_to_MemoryviewSlice_ds_float(values[3], PyBUF_WRITABLE); if (unlikely(!__pyx_v_gradinp.memview)) __PYX_ERR(1, 56, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("eval_seqcompute_numerical_gradient", 1, 4, 4, __pyx_nargs); __PYX_ERR(1, 55, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("eval_seqcompute_numerical_gradient", 1, 4, 4, __pyx_nargs); __PYX_ERR(1, 56, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -19185,11 +19200,12 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_16eval_seqcom
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("eval_seqcompute_numerical_gradient", 1);
 
-  /* "pydiffpermutohedralx.pyx":56
+  /* "pydiffpermutohedralx.pyx":57
  * 
  *     def eval_seqcompute_numerical_gradient(self, float[:] inp, int vd, float[:] dout, float[:] gradinp):
  *         self.lattice.eval_seqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])             # <<<<<<<<<<<<<<
  * 
+ *     def mteval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):
  */
   __pyx_t_1 = 0;
   __pyx_t_2 = -1;
@@ -19199,7 +19215,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_16eval_seqcom
   } else if (unlikely(__pyx_t_1 >= __pyx_v_inp.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 56, __pyx_L1_error)
+    __PYX_ERR(1, 57, __pyx_L1_error)
   }
   __pyx_t_3 = 0;
   __pyx_t_2 = -1;
@@ -19209,7 +19225,7 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_16eval_seqcom
   } else if (unlikely(__pyx_t_3 >= __pyx_v_dout.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 56, __pyx_L1_error)
+    __PYX_ERR(1, 57, __pyx_L1_error)
   }
   __pyx_t_4 = 0;
   __pyx_t_2 = -1;
@@ -19219,16 +19235,16 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_16eval_seqcom
   } else if (unlikely(__pyx_t_4 >= __pyx_v_gradinp.shape[0])) __pyx_t_2 = 0;
   if (unlikely(__pyx_t_2 != -1)) {
     __Pyx_RaiseBufferIndexError(__pyx_t_2);
-    __PYX_ERR(1, 56, __pyx_L1_error)
+    __PYX_ERR(1, 57, __pyx_L1_error)
   }
   try {
     __pyx_v_self->lattice->eval_seqcompute_numerical_gradient((&(*((float *) ( /* dim=0 */ (__pyx_v_inp.data + __pyx_t_1 * __pyx_v_inp.strides[0]) )))), __pyx_v_vd, (&(*((float *) ( /* dim=0 */ (__pyx_v_dout.data + __pyx_t_3 * __pyx_v_dout.strides[0]) )))), (&(*((float *) ( /* dim=0 */ (__pyx_v_gradinp.data + __pyx_t_4 * __pyx_v_gradinp.strides[0]) )))));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 56, __pyx_L1_error)
+    __PYX_ERR(1, 57, __pyx_L1_error)
   }
 
-  /* "pydiffpermutohedralx.pyx":55
+  /* "pydiffpermutohedralx.pyx":56
  *         self.lattice.eval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
  * 
  *     def eval_seqcompute_numerical_gradient(self, float[:] inp, int vd, float[:] dout, float[:] gradinp):             # <<<<<<<<<<<<<<
@@ -19248,6 +19264,233 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_16eval_seqcom
   return __pyx_r;
 }
 
+/* "pydiffpermutohedralx.pyx":59
+ *         self.lattice.eval_seqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
+ * 
+ *     def mteval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):             # <<<<<<<<<<<<<<
+ *         self.lattice.mteval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
+ */
+
+/* Python wrapper */
+static PyObject *__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_19mteval_ffseqcompute_numerical_gradient(PyObject *__pyx_v_self, 
+#if CYTHON_METH_FASTCALL
+PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
+#else
+PyObject *__pyx_args, PyObject *__pyx_kwds
+#endif
+); /*proto*/
+static PyMethodDef __pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_19mteval_ffseqcompute_numerical_gradient = {"mteval_ffseqcompute_numerical_gradient", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_19mteval_ffseqcompute_numerical_gradient, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_19mteval_ffseqcompute_numerical_gradient(PyObject *__pyx_v_self, 
+#if CYTHON_METH_FASTCALL
+PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
+#else
+PyObject *__pyx_args, PyObject *__pyx_kwds
+#endif
+) {
+  __Pyx_memviewslice __pyx_v_inp = { 0, 0, { 0 }, { 0 }, { 0 } };
+  int __pyx_v_vd;
+  __Pyx_memviewslice __pyx_v_dout = { 0, 0, { 0 }, { 0 }, { 0 } };
+  __Pyx_memviewslice __pyx_v_gradinp = { 0, 0, { 0 }, { 0 }, { 0 } };
+  #if !CYTHON_METH_FASTCALL
+  CYTHON_UNUSED Py_ssize_t __pyx_nargs;
+  #endif
+  CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
+  PyObject* values[4] = {0,0,0,0};
+  int __pyx_lineno = 0;
+  const char *__pyx_filename = NULL;
+  int __pyx_clineno = 0;
+  PyObject *__pyx_r = 0;
+  __Pyx_RefNannyDeclarations
+  __Pyx_RefNannySetupContext("mteval_ffseqcompute_numerical_gradient (wrapper)", 0);
+  #if !CYTHON_METH_FASTCALL
+  #if CYTHON_ASSUME_SAFE_MACROS
+  __pyx_nargs = PyTuple_GET_SIZE(__pyx_args);
+  #else
+  __pyx_nargs = PyTuple_Size(__pyx_args); if (unlikely(__pyx_nargs < 0)) return NULL;
+  #endif
+  #endif
+  __pyx_kwvalues = __Pyx_KwValues_FASTCALL(__pyx_args, __pyx_nargs);
+  {
+    PyObject **__pyx_pyargnames[] = {&__pyx_n_s_inp,&__pyx_n_s_vd,&__pyx_n_s_dout,&__pyx_n_s_gradinp,0};
+    if (__pyx_kwds) {
+      Py_ssize_t kw_args;
+      switch (__pyx_nargs) {
+        case  4: values[3] = __Pyx_Arg_FASTCALL(__pyx_args, 3);
+        CYTHON_FALLTHROUGH;
+        case  3: values[2] = __Pyx_Arg_FASTCALL(__pyx_args, 2);
+        CYTHON_FALLTHROUGH;
+        case  2: values[1] = __Pyx_Arg_FASTCALL(__pyx_args, 1);
+        CYTHON_FALLTHROUGH;
+        case  1: values[0] = __Pyx_Arg_FASTCALL(__pyx_args, 0);
+        CYTHON_FALLTHROUGH;
+        case  0: break;
+        default: goto __pyx_L5_argtuple_error;
+      }
+      kw_args = __Pyx_NumKwargs_FASTCALL(__pyx_kwds);
+      switch (__pyx_nargs) {
+        case  0:
+        if (likely((values[0] = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_inp)) != 0)) {
+          (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
+          kw_args--;
+        }
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 59, __pyx_L3_error)
+        else goto __pyx_L5_argtuple_error;
+        CYTHON_FALLTHROUGH;
+        case  1:
+        if (likely((values[1] = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_vd)) != 0)) {
+          (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
+          kw_args--;
+        }
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 59, __pyx_L3_error)
+        else {
+          __Pyx_RaiseArgtupleInvalid("mteval_ffseqcompute_numerical_gradient", 1, 4, 4, 1); __PYX_ERR(1, 59, __pyx_L3_error)
+        }
+        CYTHON_FALLTHROUGH;
+        case  2:
+        if (likely((values[2] = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_dout)) != 0)) {
+          (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
+          kw_args--;
+        }
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 59, __pyx_L3_error)
+        else {
+          __Pyx_RaiseArgtupleInvalid("mteval_ffseqcompute_numerical_gradient", 1, 4, 4, 2); __PYX_ERR(1, 59, __pyx_L3_error)
+        }
+        CYTHON_FALLTHROUGH;
+        case  3:
+        if (likely((values[3] = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_gradinp)) != 0)) {
+          (void)__Pyx_Arg_NewRef_FASTCALL(values[3]);
+          kw_args--;
+        }
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 59, __pyx_L3_error)
+        else {
+          __Pyx_RaiseArgtupleInvalid("mteval_ffseqcompute_numerical_gradient", 1, 4, 4, 3); __PYX_ERR(1, 59, __pyx_L3_error)
+        }
+      }
+      if (unlikely(kw_args > 0)) {
+        const Py_ssize_t kwd_pos_args = __pyx_nargs;
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "mteval_ffseqcompute_numerical_gradient") < 0)) __PYX_ERR(1, 59, __pyx_L3_error)
+      }
+    } else if (unlikely(__pyx_nargs != 4)) {
+      goto __pyx_L5_argtuple_error;
+    } else {
+      values[0] = __Pyx_Arg_FASTCALL(__pyx_args, 0);
+      values[1] = __Pyx_Arg_FASTCALL(__pyx_args, 1);
+      values[2] = __Pyx_Arg_FASTCALL(__pyx_args, 2);
+      values[3] = __Pyx_Arg_FASTCALL(__pyx_args, 3);
+    }
+    __pyx_v_inp = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[0], PyBUF_WRITABLE); if (unlikely(!__pyx_v_inp.memview)) __PYX_ERR(1, 59, __pyx_L3_error)
+    __pyx_v_vd = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_vd == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 59, __pyx_L3_error)
+    __pyx_v_dout = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[2], PyBUF_WRITABLE); if (unlikely(!__pyx_v_dout.memview)) __PYX_ERR(1, 59, __pyx_L3_error)
+    __pyx_v_gradinp = __Pyx_PyObject_to_MemoryviewSlice_ds_double(values[3], PyBUF_WRITABLE); if (unlikely(!__pyx_v_gradinp.memview)) __PYX_ERR(1, 59, __pyx_L3_error)
+  }
+  goto __pyx_L6_skip;
+  __pyx_L5_argtuple_error:;
+  __Pyx_RaiseArgtupleInvalid("mteval_ffseqcompute_numerical_gradient", 1, 4, 4, __pyx_nargs); __PYX_ERR(1, 59, __pyx_L3_error)
+  __pyx_L6_skip:;
+  goto __pyx_L4_argument_unpacking_done;
+  __pyx_L3_error:;
+  {
+    Py_ssize_t __pyx_temp;
+    for (__pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
+      __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
+    }
+  }
+  __PYX_XCLEAR_MEMVIEW(&__pyx_v_inp, 1);
+  __PYX_XCLEAR_MEMVIEW(&__pyx_v_dout, 1);
+  __PYX_XCLEAR_MEMVIEW(&__pyx_v_gradinp, 1);
+  __Pyx_AddTraceback("pydiffpermutohedralx.PyPermutohedral.mteval_ffseqcompute_numerical_gradient", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_RefNannyFinishContext();
+  return NULL;
+  __pyx_L4_argument_unpacking_done:;
+  __pyx_r = __pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_18mteval_ffseqcompute_numerical_gradient(((struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *)__pyx_v_self), __pyx_v_inp, __pyx_v_vd, __pyx_v_dout, __pyx_v_gradinp);
+
+  /* function exit code */
+  __PYX_XCLEAR_MEMVIEW(&__pyx_v_inp, 1);
+  __PYX_XCLEAR_MEMVIEW(&__pyx_v_dout, 1);
+  __PYX_XCLEAR_MEMVIEW(&__pyx_v_gradinp, 1);
+  {
+    Py_ssize_t __pyx_temp;
+    for (__pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
+      __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
+    }
+  }
+  __Pyx_RefNannyFinishContext();
+  return __pyx_r;
+}
+
+static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_18mteval_ffseqcompute_numerical_gradient(struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self, __Pyx_memviewslice __pyx_v_inp, int __pyx_v_vd, __Pyx_memviewslice __pyx_v_dout, __Pyx_memviewslice __pyx_v_gradinp) {
+  PyObject *__pyx_r = NULL;
+  __Pyx_RefNannyDeclarations
+  Py_ssize_t __pyx_t_1;
+  int __pyx_t_2;
+  Py_ssize_t __pyx_t_3;
+  Py_ssize_t __pyx_t_4;
+  int __pyx_lineno = 0;
+  const char *__pyx_filename = NULL;
+  int __pyx_clineno = 0;
+  __Pyx_RefNannySetupContext("mteval_ffseqcompute_numerical_gradient", 1);
+
+  /* "pydiffpermutohedralx.pyx":60
+ * 
+ *     def mteval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):
+ *         self.lattice.mteval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])             # <<<<<<<<<<<<<<
+ */
+  __pyx_t_1 = 0;
+  __pyx_t_2 = -1;
+  if (__pyx_t_1 < 0) {
+    __pyx_t_1 += __pyx_v_inp.shape[0];
+    if (unlikely(__pyx_t_1 < 0)) __pyx_t_2 = 0;
+  } else if (unlikely(__pyx_t_1 >= __pyx_v_inp.shape[0])) __pyx_t_2 = 0;
+  if (unlikely(__pyx_t_2 != -1)) {
+    __Pyx_RaiseBufferIndexError(__pyx_t_2);
+    __PYX_ERR(1, 60, __pyx_L1_error)
+  }
+  __pyx_t_3 = 0;
+  __pyx_t_2 = -1;
+  if (__pyx_t_3 < 0) {
+    __pyx_t_3 += __pyx_v_dout.shape[0];
+    if (unlikely(__pyx_t_3 < 0)) __pyx_t_2 = 0;
+  } else if (unlikely(__pyx_t_3 >= __pyx_v_dout.shape[0])) __pyx_t_2 = 0;
+  if (unlikely(__pyx_t_2 != -1)) {
+    __Pyx_RaiseBufferIndexError(__pyx_t_2);
+    __PYX_ERR(1, 60, __pyx_L1_error)
+  }
+  __pyx_t_4 = 0;
+  __pyx_t_2 = -1;
+  if (__pyx_t_4 < 0) {
+    __pyx_t_4 += __pyx_v_gradinp.shape[0];
+    if (unlikely(__pyx_t_4 < 0)) __pyx_t_2 = 0;
+  } else if (unlikely(__pyx_t_4 >= __pyx_v_gradinp.shape[0])) __pyx_t_2 = 0;
+  if (unlikely(__pyx_t_2 != -1)) {
+    __Pyx_RaiseBufferIndexError(__pyx_t_2);
+    __PYX_ERR(1, 60, __pyx_L1_error)
+  }
+  try {
+    __pyx_v_self->lattice->mteval_ffseqcompute_numerical_gradient((&(*((double *) ( /* dim=0 */ (__pyx_v_inp.data + __pyx_t_1 * __pyx_v_inp.strides[0]) )))), __pyx_v_vd, (&(*((double *) ( /* dim=0 */ (__pyx_v_dout.data + __pyx_t_3 * __pyx_v_dout.strides[0]) )))), (&(*((double *) ( /* dim=0 */ (__pyx_v_gradinp.data + __pyx_t_4 * __pyx_v_gradinp.strides[0]) )))));
+  } catch(...) {
+    __Pyx_CppExn2PyErr();
+    __PYX_ERR(1, 60, __pyx_L1_error)
+  }
+
+  /* "pydiffpermutohedralx.pyx":59
+ *         self.lattice.eval_seqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
+ * 
+ *     def mteval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):             # <<<<<<<<<<<<<<
+ *         self.lattice.mteval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
+ */
+
+  /* function exit code */
+  __pyx_r = Py_None; __Pyx_INCREF(Py_None);
+  goto __pyx_L0;
+  __pyx_L1_error:;
+  __Pyx_AddTraceback("pydiffpermutohedralx.PyPermutohedral.mteval_ffseqcompute_numerical_gradient", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __pyx_r = NULL;
+  __pyx_L0:;
+  __Pyx_XGIVEREF(__pyx_r);
+  __Pyx_RefNannyFinishContext();
+  return __pyx_r;
+}
+
 /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
@@ -19255,15 +19498,15 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_16eval_seqcom
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_19__reduce_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_21__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_19__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_19__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_19__reduce_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_21__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_21__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_21__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -19288,14 +19531,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__reduce_cython__", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__reduce_cython__", 0))) return NULL;
-  __pyx_r = __pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_18__reduce_cython__(((struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *)__pyx_v_self));
+  __pyx_r = __pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_20__reduce_cython__(((struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_18__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self) {
+static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_20__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -19335,15 +19578,15 @@ static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_18__reduce_cy
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_21__setstate_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_23__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_21__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_21__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_21__setstate_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_23__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_23__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_23__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -19417,7 +19660,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_20__setstate_cython__(((struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *)__pyx_v_self), __pyx_v___pyx_state);
+  __pyx_r = __pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_22__setstate_cython__(((struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *)__pyx_v_self), __pyx_v___pyx_state);
 
   /* function exit code */
   {
@@ -19430,7 +19673,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_20__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
+static PyObject *__pyx_pf_20pydiffpermutohedralx_15PyPermutohedral_22__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_20pydiffpermutohedralx_PyPermutohedral *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -19516,8 +19759,9 @@ static PyMethodDef __pyx_methods_20pydiffpermutohedralx_PyPermutohedral[] = {
   {"ffseqgradient", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_13ffseqgradient, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {"eval_ffseqcompute_numerical_gradient", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_15eval_ffseqcompute_numerical_gradient, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {"eval_seqcompute_numerical_gradient", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_17eval_seqcompute_numerical_gradient, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_19__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_21__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"mteval_ffseqcompute_numerical_gradient", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_19mteval_ffseqcompute_numerical_gradient, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_21__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_20pydiffpermutohedralx_15PyPermutohedral_23__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {0, 0, 0, 0}
 };
 #if CYTHON_USE_TYPE_SPECS
@@ -20630,6 +20874,7 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
     {&__pyx_n_s_PyPermutohedral_eval_seqcompute, __pyx_k_PyPermutohedral_eval_seqcompute, sizeof(__pyx_k_PyPermutohedral_eval_seqcompute), 0, 0, 1, 1},
     {&__pyx_n_s_PyPermutohedral_ffseqcompute, __pyx_k_PyPermutohedral_ffseqcompute, sizeof(__pyx_k_PyPermutohedral_ffseqcompute), 0, 0, 1, 1},
     {&__pyx_n_s_PyPermutohedral_ffseqgradient, __pyx_k_PyPermutohedral_ffseqgradient, sizeof(__pyx_k_PyPermutohedral_ffseqgradient), 0, 0, 1, 1},
+    {&__pyx_n_s_PyPermutohedral_mteval_ffseqcomp, __pyx_k_PyPermutohedral_mteval_ffseqcomp, sizeof(__pyx_k_PyPermutohedral_mteval_ffseqcomp), 0, 0, 1, 1},
     {&__pyx_n_s_PyPermutohedral_seqcompute, __pyx_k_PyPermutohedral_seqcompute, sizeof(__pyx_k_PyPermutohedral_seqcompute), 0, 0, 1, 1},
     {&__pyx_n_s_PyPermutohedral_seqgradient, __pyx_k_PyPermutohedral_seqgradient, sizeof(__pyx_k_PyPermutohedral_seqgradient), 0, 0, 1, 1},
     {&__pyx_n_s_PyPermutohedral_seqinit, __pyx_k_PyPermutohedral_seqinit, sizeof(__pyx_k_PyPermutohedral_seqinit), 0, 0, 1, 1},
@@ -20641,7 +20886,7 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
     {&__pyx_n_s_View_MemoryView, __pyx_k_View_MemoryView, sizeof(__pyx_k_View_MemoryView), 0, 0, 1, 1},
     {&__pyx_kp_u__2, __pyx_k__2, sizeof(__pyx_k__2), 0, 1, 0, 0},
     {&__pyx_n_s__3, __pyx_k__3, sizeof(__pyx_k__3), 0, 0, 1, 1},
-    {&__pyx_n_s__35, __pyx_k__35, sizeof(__pyx_k__35), 0, 0, 1, 1},
+    {&__pyx_n_s__36, __pyx_k__36, sizeof(__pyx_k__36), 0, 0, 1, 1},
     {&__pyx_kp_u__6, __pyx_k__6, sizeof(__pyx_k__6), 0, 1, 0, 0},
     {&__pyx_kp_u__7, __pyx_k__7, sizeof(__pyx_k__7), 0, 1, 0, 0},
     {&__pyx_n_s_abc, __pyx_k_abc, sizeof(__pyx_k_abc), 0, 0, 1, 1},
@@ -20695,6 +20940,7 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
     {&__pyx_n_s_main, __pyx_k_main, sizeof(__pyx_k_main), 0, 0, 1, 1},
     {&__pyx_n_s_memview, __pyx_k_memview, sizeof(__pyx_k_memview), 0, 0, 1, 1},
     {&__pyx_n_s_mode, __pyx_k_mode, sizeof(__pyx_k_mode), 0, 0, 1, 1},
+    {&__pyx_n_s_mteval_ffseqcompute_numerical_gr, __pyx_k_mteval_ffseqcompute_numerical_gr, sizeof(__pyx_k_mteval_ffseqcompute_numerical_gr), 0, 0, 1, 1},
     {&__pyx_n_s_n_thread, __pyx_k_n_thread, sizeof(__pyx_k_n_thread), 0, 0, 1, 1},
     {&__pyx_n_s_name, __pyx_k_name, sizeof(__pyx_k_name), 0, 0, 1, 1},
     {&__pyx_n_s_name_2, __pyx_k_name_2, sizeof(__pyx_k_name_2), 0, 0, 1, 1},
@@ -20908,90 +21154,98 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
   __Pyx_GIVEREF(__pyx_tuple__18);
   __pyx_codeobj__19 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 5, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__18, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_pyx_unpickle_Enum, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__19)) __PYX_ERR(0, 1, __pyx_L1_error)
 
-  /* "pydiffpermutohedralx.pyx":37
+  /* "pydiffpermutohedralx.pyx":38
  *         del self.lattice
  * 
  *     def seqinit(self, float[:] feature):             # <<<<<<<<<<<<<<
  *         self.lattice.seqinit(&feature[0])
  * 
  */
-  __pyx_tuple__20 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_feature); if (unlikely(!__pyx_tuple__20)) __PYX_ERR(1, 37, __pyx_L1_error)
+  __pyx_tuple__20 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_feature); if (unlikely(!__pyx_tuple__20)) __PYX_ERR(1, 38, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__20);
   __Pyx_GIVEREF(__pyx_tuple__20);
-  __pyx_codeobj__21 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__20, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_seqinit, 37, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__21)) __PYX_ERR(1, 37, __pyx_L1_error)
+  __pyx_codeobj__21 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__20, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_seqinit, 38, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__21)) __PYX_ERR(1, 38, __pyx_L1_error)
 
-  /* "pydiffpermutohedralx.pyx":40
+  /* "pydiffpermutohedralx.pyx":41
  *         self.lattice.seqinit(&feature[0])
  * 
  *     def seqcompute(self, float[:] inp, int vd, float[:] out):             # <<<<<<<<<<<<<<
  *         self.lattice.seqcompute(&inp[0], vd, &out[0])
  * 
  */
-  __pyx_tuple__22 = PyTuple_Pack(4, __pyx_n_s_self, __pyx_n_s_inp, __pyx_n_s_vd, __pyx_n_s_out); if (unlikely(!__pyx_tuple__22)) __PYX_ERR(1, 40, __pyx_L1_error)
+  __pyx_tuple__22 = PyTuple_Pack(4, __pyx_n_s_self, __pyx_n_s_inp, __pyx_n_s_vd, __pyx_n_s_out); if (unlikely(!__pyx_tuple__22)) __PYX_ERR(1, 41, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__22);
   __Pyx_GIVEREF(__pyx_tuple__22);
-  __pyx_codeobj__23 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 4, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__22, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_seqcompute, 40, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__23)) __PYX_ERR(1, 40, __pyx_L1_error)
+  __pyx_codeobj__23 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 4, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__22, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_seqcompute, 41, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__23)) __PYX_ERR(1, 41, __pyx_L1_error)
 
-  /* "pydiffpermutohedralx.pyx":43
+  /* "pydiffpermutohedralx.pyx":44
  *         self.lattice.seqcompute(&inp[0], vd, &out[0])
  * 
  *     def seqgradient(self, float[:] dout, int vd, float[:] dinp):             # <<<<<<<<<<<<<<
  *         self.lattice.seqgradient(&dout[0], vd, &dinp[0])
  * 
  */
-  __pyx_tuple__24 = PyTuple_Pack(4, __pyx_n_s_self, __pyx_n_s_dout, __pyx_n_s_vd, __pyx_n_s_dinp); if (unlikely(!__pyx_tuple__24)) __PYX_ERR(1, 43, __pyx_L1_error)
+  __pyx_tuple__24 = PyTuple_Pack(4, __pyx_n_s_self, __pyx_n_s_dout, __pyx_n_s_vd, __pyx_n_s_dinp); if (unlikely(!__pyx_tuple__24)) __PYX_ERR(1, 44, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__24);
   __Pyx_GIVEREF(__pyx_tuple__24);
-  __pyx_codeobj__25 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 4, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__24, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_seqgradient, 43, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__25)) __PYX_ERR(1, 43, __pyx_L1_error)
+  __pyx_codeobj__25 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 4, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__24, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_seqgradient, 44, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__25)) __PYX_ERR(1, 44, __pyx_L1_error)
 
-  /* "pydiffpermutohedralx.pyx":46
+  /* "pydiffpermutohedralx.pyx":47
  *         self.lattice.seqgradient(&dout[0], vd, &dinp[0])
  * 
  *     def ffseqcompute(self, double[:] inp, int vd, double[:] out):             # <<<<<<<<<<<<<<
  *         self.lattice.ffseqcompute(&inp[0], vd, &out[0])
  * 
  */
-  __pyx_codeobj__26 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 4, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__22, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_ffseqcompute, 46, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__26)) __PYX_ERR(1, 46, __pyx_L1_error)
+  __pyx_codeobj__26 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 4, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__22, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_ffseqcompute, 47, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__26)) __PYX_ERR(1, 47, __pyx_L1_error)
 
-  /* "pydiffpermutohedralx.pyx":49
+  /* "pydiffpermutohedralx.pyx":50
  *         self.lattice.ffseqcompute(&inp[0], vd, &out[0])
  * 
  *     def ffseqgradient(self, double[:] dout, int vd, double[:] dinp):             # <<<<<<<<<<<<<<
  *         self.lattice.ffseqgradient(&dout[0], vd, &dinp[0])
  * 
  */
-  __pyx_codeobj__27 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 4, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__24, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_ffseqgradient, 49, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__27)) __PYX_ERR(1, 49, __pyx_L1_error)
+  __pyx_codeobj__27 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 4, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__24, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_ffseqgradient, 50, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__27)) __PYX_ERR(1, 50, __pyx_L1_error)
 
-  /* "pydiffpermutohedralx.pyx":52
+  /* "pydiffpermutohedralx.pyx":53
  *         self.lattice.ffseqgradient(&dout[0], vd, &dinp[0])
  * 
  *     def eval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):             # <<<<<<<<<<<<<<
  *         self.lattice.eval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
  * 
  */
-  __pyx_tuple__28 = PyTuple_Pack(5, __pyx_n_s_self, __pyx_n_s_inp, __pyx_n_s_vd, __pyx_n_s_dout, __pyx_n_s_gradinp); if (unlikely(!__pyx_tuple__28)) __PYX_ERR(1, 52, __pyx_L1_error)
+  __pyx_tuple__28 = PyTuple_Pack(5, __pyx_n_s_self, __pyx_n_s_inp, __pyx_n_s_vd, __pyx_n_s_dout, __pyx_n_s_gradinp); if (unlikely(!__pyx_tuple__28)) __PYX_ERR(1, 53, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__28);
   __Pyx_GIVEREF(__pyx_tuple__28);
-  __pyx_codeobj__29 = (PyObject*)__Pyx_PyCode_New(5, 0, 0, 5, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__28, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_eval_ffseqcompute_numerical_grad, 52, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__29)) __PYX_ERR(1, 52, __pyx_L1_error)
+  __pyx_codeobj__29 = (PyObject*)__Pyx_PyCode_New(5, 0, 0, 5, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__28, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_eval_ffseqcompute_numerical_grad, 53, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__29)) __PYX_ERR(1, 53, __pyx_L1_error)
 
-  /* "pydiffpermutohedralx.pyx":55
+  /* "pydiffpermutohedralx.pyx":56
  *         self.lattice.eval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
  * 
  *     def eval_seqcompute_numerical_gradient(self, float[:] inp, int vd, float[:] dout, float[:] gradinp):             # <<<<<<<<<<<<<<
  *         self.lattice.eval_seqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
  * 
  */
-  __pyx_codeobj__30 = (PyObject*)__Pyx_PyCode_New(5, 0, 0, 5, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__28, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_eval_seqcompute_numerical_gradie, 55, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__30)) __PYX_ERR(1, 55, __pyx_L1_error)
+  __pyx_codeobj__30 = (PyObject*)__Pyx_PyCode_New(5, 0, 0, 5, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__28, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_eval_seqcompute_numerical_gradie, 56, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__30)) __PYX_ERR(1, 56, __pyx_L1_error)
+
+  /* "pydiffpermutohedralx.pyx":59
+ *         self.lattice.eval_seqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
+ * 
+ *     def mteval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):             # <<<<<<<<<<<<<<
+ *         self.lattice.mteval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
+ */
+  __pyx_codeobj__31 = (PyObject*)__Pyx_PyCode_New(5, 0, 0, 5, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__28, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_pydiffpermutohedralx_pyx, __pyx_n_s_mteval_ffseqcompute_numerical_gr, 59, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__31)) __PYX_ERR(1, 59, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_tuple__31 = PyTuple_Pack(1, __pyx_n_s_self); if (unlikely(!__pyx_tuple__31)) __PYX_ERR(0, 1, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__31);
-  __Pyx_GIVEREF(__pyx_tuple__31);
-  __pyx_codeobj__32 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__31, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__32)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_tuple__32 = PyTuple_Pack(1, __pyx_n_s_self); if (unlikely(!__pyx_tuple__32)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__32);
+  __Pyx_GIVEREF(__pyx_tuple__32);
+  __pyx_codeobj__33 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__32, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__33)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -20999,10 +21253,10 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_tuple__33 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_pyx_state); if (unlikely(!__pyx_tuple__33)) __PYX_ERR(0, 3, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__33);
-  __Pyx_GIVEREF(__pyx_tuple__33);
-  __pyx_codeobj__34 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__33, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__34)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_tuple__34 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_pyx_state); if (unlikely(!__pyx_tuple__34)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__34);
+  __Pyx_GIVEREF(__pyx_tuple__34);
+  __pyx_codeobj__35 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__34, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__35)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_RefNannyFinishContext();
   return 0;
   __pyx_L1_error:;
@@ -21085,15 +21339,15 @@ static int __Pyx_modinit_type_init_code(void) {
   __Pyx_RefNannySetupContext("__Pyx_modinit_type_init_code", 0);
   /*--- Type init code ---*/
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_20pydiffpermutohedralx_PyPermutohedral = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_20pydiffpermutohedralx_PyPermutohedral_spec, NULL); if (unlikely(!__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral)) __PYX_ERR(1, 28, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_20pydiffpermutohedralx_PyPermutohedral_spec, __pyx_ptype_20pydiffpermutohedralx_PyPermutohedral) < 0) __PYX_ERR(1, 28, __pyx_L1_error)
+  __pyx_ptype_20pydiffpermutohedralx_PyPermutohedral = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_20pydiffpermutohedralx_PyPermutohedral_spec, NULL); if (unlikely(!__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral)) __PYX_ERR(1, 29, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_20pydiffpermutohedralx_PyPermutohedral_spec, __pyx_ptype_20pydiffpermutohedralx_PyPermutohedral) < 0) __PYX_ERR(1, 29, __pyx_L1_error)
   #else
   __pyx_ptype_20pydiffpermutohedralx_PyPermutohedral = &__pyx_type_20pydiffpermutohedralx_PyPermutohedral;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral) < 0) __PYX_ERR(1, 28, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral) < 0) __PYX_ERR(1, 29, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_20pydiffpermutohedralx_PyPermutohedral->tp_print = 0;
@@ -21103,9 +21357,9 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_20pydiffpermutohedralx_PyPermutohedral->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_PyPermutohedral, (PyObject *) __pyx_ptype_20pydiffpermutohedralx_PyPermutohedral) < 0) __PYX_ERR(1, 28, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_PyPermutohedral, (PyObject *) __pyx_ptype_20pydiffpermutohedralx_PyPermutohedral) < 0) __PYX_ERR(1, 29, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_20pydiffpermutohedralx_PyPermutohedral) < 0) __PYX_ERR(1, 28, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_20pydiffpermutohedralx_PyPermutohedral) < 0) __PYX_ERR(1, 29, __pyx_L1_error)
   #endif
   __pyx_vtabptr_array = &__pyx_vtable_array;
   __pyx_vtable_array.get_memview = (PyObject *(*)(struct __pyx_array_obj *))__pyx_array_get_memview;
@@ -22076,94 +22330,106 @@ if (!__Pyx_RefNanny) {
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_pyx_unpickle_Enum, __pyx_t_7) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
 
-  /* "pydiffpermutohedralx.pyx":37
+  /* "pydiffpermutohedralx.pyx":38
  *         del self.lattice
  * 
  *     def seqinit(self, float[:] feature):             # <<<<<<<<<<<<<<
  *         self.lattice.seqinit(&feature[0])
  * 
  */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_5seqinit, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_seqinit, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__21)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 37, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_5seqinit, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_seqinit, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__21)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 38, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_seqinit, __pyx_t_7) < 0) __PYX_ERR(1, 37, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_seqinit, __pyx_t_7) < 0) __PYX_ERR(1, 38, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   PyType_Modified(__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral);
 
-  /* "pydiffpermutohedralx.pyx":40
+  /* "pydiffpermutohedralx.pyx":41
  *         self.lattice.seqinit(&feature[0])
  * 
  *     def seqcompute(self, float[:] inp, int vd, float[:] out):             # <<<<<<<<<<<<<<
  *         self.lattice.seqcompute(&inp[0], vd, &out[0])
  * 
  */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_7seqcompute, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_seqcompute, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__23)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 40, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_7seqcompute, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_seqcompute, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__23)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 41, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_seqcompute, __pyx_t_7) < 0) __PYX_ERR(1, 40, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_seqcompute, __pyx_t_7) < 0) __PYX_ERR(1, 41, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   PyType_Modified(__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral);
 
-  /* "pydiffpermutohedralx.pyx":43
+  /* "pydiffpermutohedralx.pyx":44
  *         self.lattice.seqcompute(&inp[0], vd, &out[0])
  * 
  *     def seqgradient(self, float[:] dout, int vd, float[:] dinp):             # <<<<<<<<<<<<<<
  *         self.lattice.seqgradient(&dout[0], vd, &dinp[0])
  * 
  */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_9seqgradient, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_seqgradient, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__25)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 43, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_9seqgradient, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_seqgradient, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__25)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 44, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_seqgradient, __pyx_t_7) < 0) __PYX_ERR(1, 43, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_seqgradient, __pyx_t_7) < 0) __PYX_ERR(1, 44, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   PyType_Modified(__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral);
 
-  /* "pydiffpermutohedralx.pyx":46
+  /* "pydiffpermutohedralx.pyx":47
  *         self.lattice.seqgradient(&dout[0], vd, &dinp[0])
  * 
  *     def ffseqcompute(self, double[:] inp, int vd, double[:] out):             # <<<<<<<<<<<<<<
  *         self.lattice.ffseqcompute(&inp[0], vd, &out[0])
  * 
  */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_11ffseqcompute, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_ffseqcompute, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__26)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 46, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_11ffseqcompute, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_ffseqcompute, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__26)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 47, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_ffseqcompute, __pyx_t_7) < 0) __PYX_ERR(1, 46, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_ffseqcompute, __pyx_t_7) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   PyType_Modified(__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral);
 
-  /* "pydiffpermutohedralx.pyx":49
+  /* "pydiffpermutohedralx.pyx":50
  *         self.lattice.ffseqcompute(&inp[0], vd, &out[0])
  * 
  *     def ffseqgradient(self, double[:] dout, int vd, double[:] dinp):             # <<<<<<<<<<<<<<
  *         self.lattice.ffseqgradient(&dout[0], vd, &dinp[0])
  * 
  */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_13ffseqgradient, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_ffseqgradient, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__27)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 49, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_13ffseqgradient, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_ffseqgradient, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__27)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 50, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_ffseqgradient, __pyx_t_7) < 0) __PYX_ERR(1, 49, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_ffseqgradient, __pyx_t_7) < 0) __PYX_ERR(1, 50, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   PyType_Modified(__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral);
 
-  /* "pydiffpermutohedralx.pyx":52
+  /* "pydiffpermutohedralx.pyx":53
  *         self.lattice.ffseqgradient(&dout[0], vd, &dinp[0])
  * 
  *     def eval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):             # <<<<<<<<<<<<<<
  *         self.lattice.eval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
  * 
  */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_15eval_ffseqcompute_numerical_gradient, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_eval_ffseqcomput, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__29)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 52, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_15eval_ffseqcompute_numerical_gradient, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_eval_ffseqcomput, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__29)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 53, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_eval_ffseqcompute_numerical_grad, __pyx_t_7) < 0) __PYX_ERR(1, 52, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_eval_ffseqcompute_numerical_grad, __pyx_t_7) < 0) __PYX_ERR(1, 53, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   PyType_Modified(__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral);
 
-  /* "pydiffpermutohedralx.pyx":55
+  /* "pydiffpermutohedralx.pyx":56
  *         self.lattice.eval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
  * 
  *     def eval_seqcompute_numerical_gradient(self, float[:] inp, int vd, float[:] dout, float[:] gradinp):             # <<<<<<<<<<<<<<
  *         self.lattice.eval_seqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
  * 
  */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_17eval_seqcompute_numerical_gradient, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_eval_seqcompute, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__30)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 55, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_17eval_seqcompute_numerical_gradient, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_eval_seqcompute, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__30)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 56, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_eval_seqcompute_numerical_gradie, __pyx_t_7) < 0) __PYX_ERR(1, 55, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_eval_seqcompute_numerical_gradie, __pyx_t_7) < 0) __PYX_ERR(1, 56, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
+  PyType_Modified(__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral);
+
+  /* "pydiffpermutohedralx.pyx":59
+ *         self.lattice.eval_seqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
+ * 
+ *     def mteval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):             # <<<<<<<<<<<<<<
+ *         self.lattice.mteval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
+ */
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_19mteval_ffseqcompute_numerical_gradient, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral_mteval_ffseqcomp, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__31)); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 59, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_7);
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral, __pyx_n_s_mteval_ffseqcompute_numerical_gr, __pyx_t_7) < 0) __PYX_ERR(1, 59, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
   PyType_Modified(__pyx_ptype_20pydiffpermutohedralx_PyPermutohedral);
 
@@ -22172,7 +22438,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_19__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral___reduce_cython, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__32)); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_21__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral___reduce_cython, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__33)); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_7) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
@@ -22183,7 +22449,7 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_21__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral___setstate_cytho, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__34)); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_CyFunction_New(&__pyx_mdef_20pydiffpermutohedralx_15PyPermutohedral_23__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_PyPermutohedral___setstate_cytho, NULL, __pyx_n_s_pydiffpermutohedralx, __pyx_d, ((PyObject *)__pyx_codeobj__35)); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_7);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_7) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
@@ -28854,7 +29120,7 @@ __Pyx_PyType_GetName(PyTypeObject* tp)
     if (unlikely(name == NULL) || unlikely(!PyUnicode_Check(name))) {
         PyErr_Clear();
         Py_XDECREF(name);
-        name = __Pyx_NewRef(__pyx_n_s__35);
+        name = __Pyx_NewRef(__pyx_n_s__36);
     }
     return name;
 }

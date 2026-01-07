@@ -737,7 +737,7 @@ void Permutohedral::eval_ffseqcompute_numerical_gradient(double *inp,
 }
 
 /* For validation */
-void Permutohedral::mteval_ffseqcompute_numerical_gradient(double *inp,
+void Permutohedral::mteval_ffseqcompute_numerical_gradient(const double *inp,
                                                            const int vd,
                                                            const double *dout,
                                                            double *gradinp) {
@@ -759,7 +759,7 @@ void Permutohedral::mteval_ffseqcompute_numerical_gradient(double *inp,
 
         double *poscpy = mtposs + threadi * N_ * vd; // full copy
         double *negcpy = mtnegs + threadi * N_ * vd; // full copy
-        
+
         double *tgradinp = gradinp + threadi * tN_ * vd; // fraction
 
         for (int i = 0; i < tN_; i++) {

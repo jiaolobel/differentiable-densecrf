@@ -23,7 +23,7 @@ cdef extern from "diffpermutohedralx.h":
         # For validation
         void eval_ffseqcompute_numerical_gradient(double *inp, const int vd, const double *dout, double *gradinp) except +
         void eval_seqcompute_numerical_gradient(float *inp, const int vd, const float *dout, float *gradinp) except +
-        void mteval_ffseqcompute_numerical_gradient()
+        void mteval_ffseqcompute_numerical_gradient(const double *inp, const int vd, const double *dout, double *gradinp) except +
         
 
 cdef class PyPermutohedral:
@@ -55,4 +55,6 @@ cdef class PyPermutohedral:
 
     def eval_seqcompute_numerical_gradient(self, float[:] inp, int vd, float[:] dout, float[:] gradinp):
         self.lattice.eval_seqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
-        
+
+    def mteval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):
+        self.lattice.mteval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])
