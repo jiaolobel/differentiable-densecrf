@@ -1,3 +1,5 @@
+# conda activate tensorflow; python compile_dpermutohedralx.py build_ext --inplace
+
 from distutils.core import setup, Extension
 from Cython.Build import cythonize
 import numpy as np

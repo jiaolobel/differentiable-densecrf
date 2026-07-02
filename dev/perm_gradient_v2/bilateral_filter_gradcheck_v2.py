@@ -1,5 +1,11 @@
 """
 Docstring for bilateral_filter_gradcheck
+
+gradient checking for bilateral filter with perm lattice. 
+
+input: `lenna.jpg` as reference, `dout` as partial derivative of loss w.r.t. out
+output: `dinp` as partial derivative of loss w.r.t. inp, `gradinp` as numerical derivative of loss w.r.t. inp
+assessment: np.allclose and rel_error
 """
 
 import numpy as np
@@ -14,7 +20,8 @@ from pydiffpermutohedralx import PyPermutohedral
 
 from gradchecker import rel_error
 
-size = 512
+size = 256 # critical param, leading to time inefficiency.
+
 n_thread = 8
 reversal = False
 
@@ -135,8 +142,8 @@ gradinp /= (gradinp.max() + 1e-5)
 # dout[:] = np.random.randn(N) * 5
 # inp = np.random.randn(N)
 # dout = np.random.randn(N)
-inp[:] = np.random.rand(N) * 5
-dout[:] = np.random.rand(N) * 5
+inp[:] = np.random.rand(N) * 100
+dout[:] = np.random.rand(N) * 100
 
 print(np.abs(inp).min(), np.abs(dout).min(), inp.dtype, dout.dtype)
 
@@ -145,7 +152,9 @@ lattice.ffseqgradient(dout, vd, dinp)
 # gradinp[:] = eval_numerical_gradient_array(pyffcompute, inp, dout, h=1e-4)
 
 gradinp2 = np.zeros_like(gradinp, dtype=gradinp.dtype)
-lattice.mteval_ffseqcompute_numerical_gradient(inp, vd, dout, gradinp2)
+
+# Attn! too slow
+lattice.mteval_ffseqcompute_numerical_gradient(inp, vd, dout, gradinp2) 
 
 print("np.allclose(dinp, gradinp)", np.allclose(dinp, gradinp))
 print("rel_error(dinp, gradinp)", rel_error(dinp, gradinp))
@@ -160,16 +169,31 @@ print("np.allclose(gradinp, gradinp2)", np.allclose(gradinp, gradinp2))
 #         print(dinp[i], gradinp[i])
 
 
+# ->> multi-thread gradient checking
+dinp_mt = np.zeros_like(dinp, dtype=dinp.dtype)
+lattice.ffmtgradient(dout, vd, dinp_mt)
+
+print("np.allclose(dinp, dinp_mt)", np.allclose(dinp, dinp_mt))
+print("rel_error(dinp, dinp_mt)", rel_error(dinp, dinp_mt))
+
+print("np.allclose(dinp_mt, gradinp2)", np.allclose(dinp_mt, gradinp2))
+print("rel_error(dinp_mt, gradinp2)", rel_error(dinp_mt, gradinp2))
+
+
 dinp /= (dinp.max() + 1e-5)
 # dinp_nonrev /= (dinp_nonrev.max() + 1e-5)
 gradinp /= (gradinp.max() + 1e-5)
 gradinp2 /= (gradinp2.max() + 1e-5)
+
+
+dinp_mt /= (dinp_mt.max() + 1e-5)
 
 cv2.imshow('im', im[..., ::-1])
 cv2.imshow('dst', dst[..., ::-1])
 cv2.imshow("dinp", dinp.reshape([h, w])[..., ::-1])
 cv2.imshow("gradinp", gradinp.reshape([h, w])[..., ::-1])
 cv2.imshow("gradinp2", gradinp2.reshape([h, w])[..., ::-1])
+cv2.imshow("dinp_mt", dinp_mt.reshape((h, w))[..., ::-1])
 # cv2.imshow("dinp_nonrev", dinp_nonrev.reshape([h, w])[..., ::-1])
 # cv2.imshow("diff", diff.reshape([h, w])[..., ::-1])
 cv2.waitKey()

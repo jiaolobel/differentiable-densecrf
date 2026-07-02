@@ -45,6 +45,11 @@ class Permutohedral {
     void mtinit(const float *feature);
     void mtcompute(const float *inp, const int vd, float *out);
 
+    // 2026.06.26 Multi-thread gradient for float data
+    void mtgradient(const float *dout, const int vd, float *dinp);
+    // 2026.06.29 Multi-thread gradient for double data
+    void ffmtgradient(const double *dout, const int vd, double *dinp);
+
     // For validation
     void eval_ffseqcompute_numerical_gradient(double *inp, const int vd,
                                               const double *dout,

@@ -16,9 +16,13 @@ cdef extern from "diffpermutohedralx.h":
         void ffseqcompute(const double *inp, const int vd, double *out) except + 
         void ffseqgradient(const double *dout, const int vd, double *dinp) except + 
 
-        # # Multi-thread computation
-        # void mtinit(const float *feature) except +
-        # void mtcompute(const float *inp, const int vd, float *out) except +
+        # Multi-thread computation
+        void mtinit(const float *feature) except +
+        void mtcompute(const float *inp, const int vd, float *out) except +
+
+        # Multi-thread gradient
+        void mtgradient(const float *dout, const int vd, float *dinp) except +
+        void ffmtgradient(const double *dout, const int vd, double *dinp) except +
 
         # For validation
         void eval_ffseqcompute_numerical_gradient(double *inp, const int vd, const double *dout, double *gradinp) except +
@@ -49,6 +53,20 @@ cdef class PyPermutohedral:
 
     def ffseqgradient(self, double[:] dout, int vd, double[:] dinp):
         self.lattice.ffseqgradient(&dout[0], vd, &dinp[0])
+
+    # multi-thread init and compute
+    def mtinit(self, float[:] feature):
+        self.lattice.mtinit(&feature[0])
+
+    def mtcompute(self, float[:] inp, int vd, float[:] out):
+        self.lattice.mtcompute(&inp[0], vd, &out[0])
+
+    # multi-thread gradient
+    def mtgradient(self, float[:] dout, int vd, float[:] dinp):
+        self.lattice.mtgradient(&dout[0], vd, &dinp[0])
+
+    def ffmtgradient(self, double[:] dout, int vd, double[:] dinp):
+        self.lattice.ffmtgradient(&dout[0], vd, &dinp[0])
 
     def eval_ffseqcompute_numerical_gradient(self, double[:] inp, int vd, double[:] dout, double[:] gradinp):
         self.lattice.eval_ffseqcompute_numerical_gradient(&inp[0], vd, &dout[0], &gradinp[0])

@@ -31,7 +31,8 @@
 // 2025.07.31 try multi-processing
 // 2025.08.06 try thread in cpp
 
-// 2025.01.06 create `ffseqgradient` and `seqgradient`.
+// 2026.01.06 create `ffseqgradient` and `seqgradient`.
+// 2026.06.29 create `ffmtgradient` and `mtgradient`.
 
 #include "diffpermutohedralx.h"
 
@@ -127,7 +128,7 @@ Permutohedral::Permutohedral(int N, int d, int n_thread, bool reversal) {
     d1_ = d + 1;
 
     // For slicing
-    alpha_ = 1.f / (1.f + powf(2, -d_));
+    alpha_ = 1.f / (1.f + powf(2.f, -d_));
 
     reversal_ = reversal;
 
@@ -162,10 +163,10 @@ void Permutohedral::seqinit(const float *feature) {
 
     // Expected standard deviation of our filter (p.6 in [Adams et al.,
     // 2010])
-    float inv_std_dev = sqrtf(2. / 3.) * d1_;
+    float inv_std_dev = sqrtf(2.f / 3.f) * d1_;
     // Compute the diagonal part of E (p.5 in [Adams et al., 2010])
     for (int i = 0; i < d_; i++) {
-        scale_factor[i] = 1.f / sqrtf((i + 2) * (i + 1)) * inv_std_dev;
+        scale_factor[i] = 1.f / sqrtf((float)((i + 2) * (i + 1))) * inv_std_dev;
     }
 
     // Compute the simplex each feature lies in
@@ -224,7 +225,7 @@ void Permutohedral::seqinit(const float *feature) {
 
         // Compute the barycentric coordinates (p.10 in [Adams et al.,
         // 2010])
-        fill(barycentric, barycentric + d_ + 2, 0);
+        fill(barycentric, barycentric + d_ + 2, 0.f);
         for (int i = 0; i < d1_; i++) {
             float v = (elevated[i] - rem0[i]) * down_factor;
             barycentric[d_ - rank[i]] += v;
@@ -314,10 +315,10 @@ void Permutohedral::tinit(const float *tfeature, int threadi, short *tkey) {
 
     // Expected standard deviation of our filter (p.6 in [Adams et al.,
     // 2010])
-    float inv_std_dev = sqrtf(2. / 3.) * d1_;
+    float inv_std_dev = sqrtf(2.f / 3.f) * d1_;
     // Compute the diagonal part of E (p.5 in [Adams et al., 2010])
     for (int i = 0; i < d_; i++) {
-        scale_factor[i] = 1.f / sqrtf((i + 2) * (i + 1)) * inv_std_dev;
+        scale_factor[i] = 1.f / sqrtf((float)((i + 2) * (i + 1))) * inv_std_dev;
     }
 
     // Compute the simplex each feature lies in
@@ -378,7 +379,7 @@ void Permutohedral::tinit(const float *tfeature, int threadi, short *tkey) {
 
         // Compute the barycentric coordinates (p.10 in [Adams et al.,
         // 2010])
-        fill(barycentric, barycentric + d_ + 2, 0);
+        fill(barycentric, barycentric + d_ + 2, 0.f);
         for (int i = 0; i < d1_; i++) {
             float v = (elevated[i] - rem0[i]) * down_factor;
             barycentric[d_ - rank[i]] += v;
@@ -510,7 +511,7 @@ void Permutohedral::seqcompute(const float *inp, const int vd, float *out) {
         value = tmp;
     }
 
-    fill(out, out + N_ * vd, 0);
+    fill(out, out + N_ * vd, 0.f);
 
     for (int i = 0; i < N_; i++) {
         for (int j = 0; j < d1_; j++) {
@@ -671,9 +672,9 @@ void Permutohedral::seqgradient(const float *dout, const int vd, float *dinp) {
 
             for (int v = 0; v < vd; v++) {
                 int i1 = i + 1;
-                dbuffer[n1 * vd + v] += 0.5 * dvalue[i1 * vd + v];
-                dbuffer[n2 * vd + v] += 0.5 * dvalue[i1 * vd + v];
-                dbuffer[i1 * vd + v] += 1.0 * dvalue[i1 * vd + v];
+                dbuffer[n1 * vd + v] += 0.5f * dvalue[i1 * vd + v];
+                dbuffer[n2 * vd + v] += 0.5f * dvalue[i1 * vd + v];
+                dbuffer[i1 * vd + v] += 1.0f * dvalue[i1 * vd + v];
             }
         }
 
@@ -903,7 +904,7 @@ void Permutohedral::mtcompute(const float *inp, const int value_size,
     }
 
     // Seq slicing
-    fill(out, out + N_ * value_size, 0);
+    fill(out, out + N_ * value_size, 0.f);
 
     // Multi-thread splicing
     auto tslice = [this, out, value_size, value](int threadi) {
@@ -933,6 +934,271 @@ void Permutohedral::mtcompute(const float *inp, const int value_size,
 
     delete[] value;
     delete[] buffer;
+}
+
+/*
+
+2026.06.26 Multi-thread analytical gradient for float data
+
+*/
+void Permutohedral::mtgradient(const float *dout, const int vd, float *dinp) {
+    // dloss/dinp = dloss/dslice * dslice/dblur * dblur/dsplat * dsplat/dinp
+    // dloss/dslice = dout
+
+    float *dvalue = new float[(M_ + 2) * vd];
+    float *dbuffer = new float[(M_ + 2) * vd];
+    fill(dvalue, dvalue + (M_ + 2) * vd, 0.f);
+
+    // 1. Multi-thread impl for dloss/dblur = dloss/dslice * dslice/dblur
+    // 1.1 Mapping, dist
+    float *mapdvalues = new float[n_thread_ * (M_ + 2) * vd];
+    fill(mapdvalues, mapdvalues + n_thread_ * (M_ + 2) * vd, 0.f);
+
+    auto teval_dl_dblur = [this, dout, vd, mapdvalues](int threadidx) {
+        const float *tdout = dout + threadidx * tN_ * vd;
+        float *mapdvalue = mapdvalues + threadidx * (M_ + 2) * vd;
+        int *tos = os_ + threadidx * tN_ * d1_;
+        float *tws = ws_ + threadidx * tN_ * d1_;
+        for (int i = 0; i < tN_; i++) {
+            for (int j = 0; j < d1_; j++) {
+                int o = tos[i * d1_ + j];
+                float w = tws[i * d1_ + j];
+
+                for (int v = 0; v < vd; v++) {
+                    mapdvalue[o * vd + v] += alpha_ * w * tdout[i * vd + v];
+                }
+            }
+        }
+    };
+
+    std::vector<std::thread> dldblurThreads;
+    for (int i = 0; i < n_thread_; i++) {
+        dldblurThreads.emplace_back(teval_dl_dblur, i);
+    }
+    for (auto &t : dldblurThreads) {
+        t.join();
+    }
+
+    // 1.2 Reduce
+    for (int i = 0; i < n_thread_; i++) {
+        float *mapdvalue = mapdvalues + i * (M_ + 2) * vd;
+        for (int j = 0; j < M_ + 2; j++) {
+            for (int v = 0; v < vd; v++) {
+                dvalue[j * vd + v] += mapdvalue[j * vd + v];
+            }
+        }
+    }
+
+    delete[] mapdvalues;
+    // // Seq gradient as reference.
+    // for (int i = 0; i < N_; i++) {
+    //     for (int j = 0; j < d1_; j++) {
+    //         int o = os_[i * d1_ + j];
+    //         float w = ws_[i * d1_ + j];
+
+    //         for (int v = 0; v < vd; v++) {
+    //             dvalue[o * vd + v] += alpha_ * w * dout[i * vd + v];
+    //         }
+    //     }
+    // }
+
+    // 2. Seq evaluate dloss/dsplat = dloss/dblur * dblur/dsplat
+    for (int j = reversal_ ? 0 : d_; j <= d_ && j >= 0; reversal_ ? j++ : j--) {
+        fill(dbuffer, dbuffer + (M_ + 2) * vd, 0.f);
+
+        for (int i = 0; i < M_; i++) {
+            int n1 = blur_neighbors_[j * M_ * 2 + i * 2 + 0];
+            int n2 = blur_neighbors_[j * M_ * 2 + i * 2 + 1];
+
+            for (int v = 0; v < vd; v++) {
+                int i1 = i + 1;
+                dbuffer[n1 * vd + v] += 0.5f * dvalue[i1 * vd + v];
+                dbuffer[n2 * vd + v] += 0.5f * dvalue[i1 * vd + v];
+                dbuffer[i1 * vd + v] += 1.0f * dvalue[i1 * vd + v];
+            }
+        }
+
+        float *tmp = dbuffer;
+        dbuffer = dvalue;
+        dvalue = tmp;
+    }
+
+    // 3. Multi-thread evaluate dloss/dinp = dloss/dsplat * dsplat/dinp
+    fill(dinp, dinp + N_ * vd, 0.f);
+
+    // 3.1 Mapping
+    auto teval_dl_dinp = [this, dvalue, vd, dinp](int threadidx) {
+        float *tdinp = dinp + threadidx * tN_ * vd;
+        int *tos = os_ + threadidx * tN_ * d1_;
+        float *tws = ws_ + threadidx * tN_ * d1_;
+
+        for (int i = 0; i < tN_; i++) {
+            for (int j = 0; j < d1_; j++) {
+                int o = tos[i * d1_ + j];
+                float w = tws[i * d1_ + j];
+
+                for (int v = 0; v < vd; v++) {
+                    tdinp[i * vd + v] += w * dvalue[o * vd + v];
+                }
+            }
+        }
+    };
+
+    std::vector<std::thread> dldinpThreads;
+    for (int i = 0; i < n_thread_; i++) {
+        dldinpThreads.emplace_back(teval_dl_dinp, i);
+    }
+    for (auto &t : dldinpThreads) {
+        t.join();
+    }
+
+    // // seq gradient as reference.
+    // for (int i = 0; i < N_; i++) {
+    //     for (int j = 0; j < d1_; j++) {
+    //         int o = os_[i * d1_ + j];
+    //         float w = ws_[i * d1_ + j];
+
+    //         for (int v = 0; v < vd; v++) {
+    //             dinp[i * vd + v] += w * dvalue[o * vd + v];
+    //         }
+    //     }
+    // }
+
+    delete[] dvalue;
+    delete[] dbuffer;
+}
+
+/*
+
+2026.06.26 Multi-thread analytical gradient for double data
+
+*/
+void Permutohedral::ffmtgradient(const double *dout, const int vd,
+                                 double *dinp) {
+    // dloss/dinp = dloss/dslice * dslice/dblur * dblur/dsplat * dsplat/dinp
+    // dloss/dslice = dout
+
+    double *dvalue = new double[(M_ + 2) * vd];
+    double *dbuffer = new double[(M_ + 2) * vd];
+    fill(dvalue, dvalue + (M_ + 2) * vd, 0.0);
+
+    // 1. Multi-thread impl for dloss/dblur = dloss/dslice * dslice/dblur
+    // 1.1 Mapping, dist
+    double *mapdvalues = new double[n_thread_ * (M_ + 2) * vd];
+    fill(mapdvalues, mapdvalues + n_thread_ * (M_ + 2) * vd, 0.0);
+
+    auto teval_dl_dblur = [this, dout, vd, mapdvalues](int threadidx) {
+        const double *tdout = dout + threadidx * tN_ * vd;
+        double *mapdvalue = mapdvalues + threadidx * (M_ + 2) * vd;
+        int *tos = os_ + threadidx * tN_ * d1_;
+        float *tws = ws_ + threadidx * tN_ * d1_;
+        for (int i = 0; i < tN_; i++) {
+            for (int j = 0; j < d1_; j++) {
+                int o = tos[i * d1_ + j];
+                float w = tws[i * d1_ + j];
+
+                for (int v = 0; v < vd; v++) {
+                    mapdvalue[o * vd + v] += alpha_ * w * tdout[i * vd + v];
+                }
+            }
+        }
+    };
+
+    std::vector<std::thread> dldblurThreads;
+    for (int i = 0; i < n_thread_; i++) {
+        dldblurThreads.emplace_back(teval_dl_dblur, i);
+    }
+    for (auto &t : dldblurThreads) {
+        t.join();
+    }
+
+    // 1.2 Reduce
+    for (int i = 0; i < n_thread_; i++) {
+        double *mapdvalue = mapdvalues + i * (M_ + 2) * vd;
+        for (int j = 0; j < M_ + 2; j++) {
+            for (int v = 0; v < vd; v++) {
+                dvalue[j * vd + v] += mapdvalue[j * vd + v];
+            }
+        }
+    }
+
+    delete[] mapdvalues;
+    // // Seq gradient as reference.
+    // for (int i = 0; i < N_; i++) {
+    //     for (int j = 0; j < d1_; j++) {
+    //         int o = os_[i * d1_ + j];
+    //         float w = ws_[i * d1_ + j];
+
+    //         for (int v = 0; v < vd; v++) {
+    //             dvalue[o * vd + v] += alpha_ * w * dout[i * vd + v];
+    //         }
+    //     }
+    // }
+
+    // 2. Seq evaluate dloss/dsplat = dloss/dblur * dblur/dsplat
+    for (int j = reversal_ ? 0 : d_; j <= d_ && j >= 0; reversal_ ? j++ : j--) {
+        fill(dbuffer, dbuffer + (M_ + 2) * vd, 0.f);
+
+        for (int i = 0; i < M_; i++) {
+            int n1 = blur_neighbors_[j * M_ * 2 + i * 2 + 0];
+            int n2 = blur_neighbors_[j * M_ * 2 + i * 2 + 1];
+
+            for (int v = 0; v < vd; v++) {
+                int i1 = i + 1;
+                dbuffer[n1 * vd + v] += 0.5 * dvalue[i1 * vd + v];
+                dbuffer[n2 * vd + v] += 0.5 * dvalue[i1 * vd + v];
+                dbuffer[i1 * vd + v] += 1.0 * dvalue[i1 * vd + v];
+            }
+        }
+
+        double *tmp = dbuffer;
+        dbuffer = dvalue;
+        dvalue = tmp;
+    }
+
+    // 3. Multi-thread evaluate dloss/dinp = dloss/dsplat * dsplat/dinp
+    fill(dinp, dinp + N_ * vd, 0.0);
+
+    // 3.1 Mapping
+    auto teval_dl_dinp = [this, dvalue, vd, dinp](int threadidx) {
+        double *tdinp = dinp + threadidx * tN_ * vd;
+        int *tos = os_ + threadidx * tN_ * d1_;
+        float *tws = ws_ + threadidx * tN_ * d1_;
+
+        for (int i = 0; i < tN_; i++) {
+            for (int j = 0; j < d1_; j++) {
+                int o = tos[i * d1_ + j];
+                float w = tws[i * d1_ + j];
+
+                for (int v = 0; v < vd; v++) {
+                    tdinp[i * vd + v] += w * dvalue[o * vd + v];
+                }
+            }
+        }
+    };
+
+    std::vector<std::thread> dldinpThreads;
+    for (int i = 0; i < n_thread_; i++) {
+        dldinpThreads.emplace_back(teval_dl_dinp, i);
+    }
+    for (auto &t : dldinpThreads) {
+        t.join();
+    }
+
+    // // seq gradient as reference.
+    // for (int i = 0; i < N_; i++) {
+    //     for (int j = 0; j < d1_; j++) {
+    //         int o = os_[i * d1_ + j];
+    //         float w = ws_[i * d1_ + j];
+
+    //         for (int v = 0; v < vd; v++) {
+    //             dinp[i * vd + v] += w * dvalue[o * vd + v];
+    //         }
+    //     }
+    // }
+
+    delete[] dvalue;
+    delete[] dbuffer;
 }
 
 Permutohedral::~Permutohedral() {
